@@ -2,7 +2,7 @@
 @font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
-:root{--ink:#24292F;--paper:#FAF8F6;--pom:#B4233A;--pom-dark:#8E1A2D;--pom-soft:#F9E7EA;--line:#E6E1DB;--muted:#62676F;--card:#fff;
+:root{--ink:#24292F;--paper:#FAF8F6;--pom:#A6152D;--pom-dark:#86101F;--pom-soft:#F8E6E9;--line:#E6E1DB;--muted:#62676F;--card:#fff;
 /* Abadis brand colour: placeholder until the official brand file arrives */
 --abadis:#0F625E;--abadis-soft:#E9F4F1}
 *{box-sizing:border-box}
@@ -15,9 +15,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .skip{position:absolute;right:-999px}.skip:focus{right:8px;top:8px;background:#fff;padding:6px 10px;z-index:9}
 header.top{background:#fff;border-bottom:1px solid var(--line)}
 .head-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0 10px}
-.brand{display:flex;flex-direction:column}
-.brand .name{font-size:30px;font-weight:800;line-height:1.25}
-.brand .name b{color:var(--pom)}
+.brand{display:flex;flex-direction:column;align-items:flex-start}
+.brand picture{display:block;line-height:0}
+.brand-logo{display:block;height:56px;width:auto;max-width:100%}
+.foot-brand{margin:0 0 6px}.foot-brand img{display:block;height:40px;width:auto}
 .brand .tagline{color:var(--muted);font-size:14px}
 .sponsor{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
 .sponsor .logo{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:128px;height:48px;padding:0 14px;border:1.5px dashed var(--abadis);border-radius:8px;color:var(--abadis);font-weight:800;font-size:18px;line-height:1.1;background:var(--abadis-soft)}
@@ -102,7 +103,8 @@ footer p{margin:4px 0}footer a{color:var(--pom)}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}}
 @media(max-width:600px){
  .head-row{flex-direction:column;align-items:stretch;gap:8px;padding:10px 0 8px}
- .brand .name{font-size:26px}
+ .brand-logo{height:44px}
+ .foot-brand img{height:34px}
  .sponsor{flex-direction:row;justify-content:space-between;background:var(--abadis-soft);border-radius:8px;padding:6px 10px}
  .sponsor .logo{min-width:0;height:34px;font-size:15px;padding:0 10px;flex-direction:row;gap:6px}
  .sponsor small{font-size:12px;color:var(--abadis);font-weight:700}
