@@ -3,7 +3,7 @@
 @font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
 :root{--ink:#24292F;--paper:#FAF8F6;--pom:#A6152D;--pom-dark:#86101F;--pom-soft:#F8E6E9;--line:#E6E1DB;--muted:#62676F;--card:#fff;
-/* Abadis brand colour: placeholder until the official brand file arrives */
+/* Abadis brand colour (official Abadis Med logo is teal #0E7576); used only inside the banner slots */
 --abadis:#0F625E;--abadis-soft:#E9F4F1}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -20,10 +20,6 @@ header.top{background:#fff;border-bottom:1px solid var(--line)}
 .brand-logo{display:block;height:56px;width:auto;max-width:100%}
 .foot-brand{margin:0 0 6px}.foot-brand img{display:block;height:40px;width:auto}
 .brand .tagline{color:var(--muted);font-size:14px}
-.sponsor{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
-.sponsor .logo{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:128px;height:48px;padding:0 14px;border:1.5px dashed var(--abadis);border-radius:8px;color:var(--abadis);font-weight:800;font-size:18px;line-height:1.1;background:var(--abadis-soft)}
-.sponsor .logo em{font-style:normal;font-size:10px;font-weight:500;color:var(--muted)}
-.sponsor small{font-size:12px;color:var(--muted)}
 form.search{display:flex;padding-bottom:12px}
 form.search input,.filters input,.filters select{min-width:0;height:44px;border:1px solid var(--line);padding:0 14px;font:inherit;font-size:16px;background:var(--paper);color:var(--ink);-webkit-appearance:none;appearance:none;border-radius:10px}
 form.search input{flex:1;border-radius:0 10px 10px 0;border-left:0}
@@ -105,9 +101,6 @@ footer p{margin:4px 0}footer a{color:var(--pom)}
  .head-row{flex-direction:column;align-items:stretch;gap:8px;padding:10px 0 8px}
  .brand-logo{height:44px}
  .foot-brand img{height:34px}
- .sponsor{flex-direction:row;justify-content:space-between;background:var(--abadis-soft);border-radius:8px;padding:6px 10px}
- .sponsor .logo{min-width:0;height:34px;font-size:15px;padding:0 10px;flex-direction:row;gap:6px}
- .sponsor small{font-size:12px;color:var(--abadis);font-weight:700}
  .grid3{grid-template-columns:1fr}
  .featured{padding:14px 16px}.featured h1{font-size:21px}.featured p{font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
  .featured .btn{width:100%}
@@ -121,3 +114,18 @@ footer p{margin:4px 0}footer a{color:var(--pom)}
  .ptitle{font-size:22px}
 }
 .preview-bar{background:#FFF4D6;color:#5b4500;font-size:13px;line-height:1.7;text-align:center;padding:6px 12px;border-bottom:1px solid #EBD79A}
+
+/* Sponsor line: slim, pomegranate palette, no box */
+.sponsor{display:inline-flex;align-items:center;gap:10px;padding:6px 16px;border:1px solid #F0D3D8;border-radius:999px;background:#fff;white-space:nowrap;line-height:1}
+.sponsor .sp-label{font-size:13px;font-weight:500;color:var(--pom);letter-spacing:0}
+.sponsor .sp-logo{display:block;height:40px;width:auto}
+.sponsor:hover{border-color:var(--pom);background:var(--pom-soft)}
+.foot-sponsor{display:flex;justify-content:flex-start;margin:8px 0 10px!important}
+.foot-sponsor .sponsor .sp-logo{height:34px}
+@media(max-width:600px){
+ .head-row{gap:8px}
+ .sponsor{align-self:flex-start;padding:4px 12px;gap:8px}
+ .sponsor .sp-label{font-size:12px}
+ .sponsor .sp-logo{height:30px}
+ .foot-sponsor{justify-content:center}
+}
