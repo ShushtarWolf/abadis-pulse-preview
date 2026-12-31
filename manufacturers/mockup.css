@@ -355,3 +355,32 @@ a.company-link:hover{color:var(--pom-dark);text-decoration-color:var(--pom-dark)
  .p-hero h1{font-size:21px;margin-top:0}
  .p-hero .en{font-size:13.5px;overflow-wrap:anywhere}
 }
+
+/* ---------- maps ---------- */
+.map-card{min-width:0}
+.directory-map{margin:14px 0 18px}
+.map-head{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin-bottom:12px}
+.icard .map-head h2{margin:0}
+.icard .map-status{font-size:13px;color:var(--muted);margin:0}
+.map-frame{position:relative;isolation:isolate;z-index:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#eef0ed}
+.mk-map{height:320px;width:100%;position:relative;z-index:0}
+.directory-map .mk-map{height:520px}
+.map-loading{display:flex;height:100%;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+.map-tile-error{position:absolute;inset-inline:12px;top:12px;z-index:1000;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12.5px}
+.map-foot{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:10px;font-size:13.5px;line-height:1.7}
+.map-caption{min-width:0;flex:1 1 220px}
+.map-caption-note{display:block;color:var(--muted);font-size:12px;line-height:1.8}
+.map-controls{display:flex;gap:8px;flex-wrap:wrap}
+.map-controls:not(:has(button:not([hidden]))){display:none}
+.map-btn,.map-retry{font:inherit;font-size:12.5px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:9px;padding:5px 12px;min-height:38px;cursor:pointer}
+.map-btn:hover,.map-retry:hover{border-color:var(--pom);color:var(--pom)}
+.map-missing{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:16px;color:var(--muted);font-size:14px}
+@media(max-width:760px){
+ .mk-map{height:280px}
+ .directory-map .mk-map{height:380px}
+ .map-card{padding:12px}
+ .directory-map{scroll-margin-top:150px}
+ .map-missing .btn{width:100%}
+}
+
+.map-card .map-caption{direction:rtl;text-align:right}
