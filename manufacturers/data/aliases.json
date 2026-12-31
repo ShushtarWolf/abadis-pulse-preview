@@ -1,0 +1,481 @@
+{
+ "note": "Aliases (Persian and English names and common short forms) used by assets/company-linker.js to link company mentions in news text to manufacturers/company/<slug>.html. Short forms that are also ordinary words or place names (e.g. ورید، کوثر، پردیس، سها، ریما، نوین) are deliberately left out to avoid false links.",
+ "profile_path": "company/{slug}.html",
+ "companies": [
+  {
+   "slug": "abadis",
+   "name_fa": "مخازن طبی آبادیس",
+   "name_en": "Abadis Med (Abadis Medical Reservoirs)",
+   "aliases": [
+    "مخازن طبی آبادیس",
+    "آبادیس مد",
+    "آبادیس",
+    "Abadis Med",
+    "Abadis Medical Reservoirs",
+    "Abadis",
+    "Abadis Med (Abadis Medical Reservoirs)"
+   ]
+  },
+  {
+   "slug": "varid",
+   "name_fa": "گروه تولیدی پزشکی ورید",
+   "name_en": "Varid Medical Production Group",
+   "aliases": [
+    "گروه تولیدی پزشکی ورید",
+    "تولیدی پزشکی ورید",
+    "پزشکی ورید",
+    "Varid",
+    "Varid Medical Production Group"
+   ]
+  },
+  {
+   "slug": "soha",
+   "name_fa": "تجهیزات پزشکی هلال ایران (سها)",
+   "name_en": "Helal Iran Medical Devices (Soha)",
+   "aliases": [
+    "تجهیزات پزشکی هلال ایران (سها)",
+    "تجهیزات پزشکی هلال ایران",
+    "هلال ایران",
+    "سها مدیکال",
+    "Helal Iran Medical Devices",
+    "Soha",
+    "Helal Iran Medical Devices (Soha)"
+   ]
+  },
+  {
+   "slug": "supa",
+   "name_fa": "ساخت وسایل پزشکی ایران (سوپا)",
+   "name_en": "Supa Medical Devices",
+   "aliases": [
+    "ساخت وسایل پزشکی ایران (سوپا)",
+    "ساخت وسایل پزشکی ایران",
+    "سوپا",
+    "Supa",
+    "Supa Medical Devices"
+   ]
+  },
+  {
+   "slug": "bpi",
+   "name_fa": "تولیدی باندهای پزشکی ایران",
+   "name_en": "Bandhaye Pezeshki Iran (BPI)",
+   "aliases": [
+    "تولیدی باندهای پزشکی ایران",
+    "باندهای پزشکی ایران",
+    "باندهای پزشکی",
+    "Bandhaye Pezeshki",
+    "BPI",
+    "Bandhaye Pezeshki Iran (BPI)"
+   ]
+  },
+  {
+   "slug": "medoxin",
+   "name_fa": "دیبانیک آلتین",
+   "name_en": "Dibanik Altin (Medoxin)",
+   "aliases": [
+    "دیبانیک آلتین",
+    "Dibanik Altin",
+    "Medoxin",
+    "Dibanik Altin (Medoxin)"
+   ]
+  },
+  {
+   "slug": "dgdena",
+   "name_fa": "دی‌جی دنا",
+   "name_en": "D.G. Dena",
+   "aliases": [
+    "دی‌جی دنا",
+    "دی جی دنا",
+    "دیجی دنا",
+    "D.G. Dena",
+    "DG Dena"
+   ]
+  },
+  {
+   "slug": "mediateb",
+   "name_fa": "مدیا طب تجهیز",
+   "name_en": "Media Teb Tajhiz",
+   "aliases": [
+    "مدیا طب تجهیز",
+    "Media Teb Tajhiz"
+   ]
+  },
+  {
+   "slug": "farazma",
+   "name_fa": "فرآزما تحقیق",
+   "name_en": "Farazma Tahhigh",
+   "aliases": [
+    "فرآزما تحقیق",
+    "فراآزما تحقیق",
+    "Farazma",
+    "Farazma Tahhigh"
+   ]
+  },
+  {
+   "slug": "pharmed",
+   "name_fa": "فارمد پلیمر رایان",
+   "name_en": "Pharmed Polymer Rayan",
+   "aliases": [
+    "فارمد پلیمر رایان",
+    "فارمد پلیمر",
+    "Pharmed Polymer Rayan"
+   ]
+  },
+  {
+   "slug": "avanteb",
+   "name_fa": "آوان طب",
+   "name_en": "AVANteb",
+   "aliases": [
+    "آوان طب",
+    "آوانطب",
+    "AVANteb",
+    "Avan Teb"
+   ]
+  },
+  {
+   "slug": "gohar",
+   "name_fa": "گوهر شفا",
+   "name_en": "Gohar Shafa",
+   "aliases": [
+    "گوهر شفا",
+    "گوهرشفا",
+    "Gohar Shafa"
+   ]
+  },
+  {
+   "slug": "iraniantajhiz",
+   "name_fa": "ایرانیان تجهیز سینا",
+   "name_en": "Iranian Tajhiz Sina",
+   "aliases": [
+    "ایرانیان تجهیز سینا",
+    "Iranian Tajhiz Sina"
+   ]
+  },
+  {
+   "slug": "farafan",
+   "name_fa": "مهندسی فرافن",
+   "name_en": "Farafan Engineering",
+   "aliases": [
+    "مهندسی فرافن",
+    "فرافن",
+    "Farafan",
+    "Farafan Engineering"
+   ]
+  },
+  {
+   "slug": "arvand",
+   "name_fa": "آروند فن پارس",
+   "name_en": "Arvand Fan Pars",
+   "aliases": [
+    "آروند فن پارس",
+    "آروندفن پارس",
+    "آروند فن",
+    "Arvand Fan Pars"
+   ]
+  },
+  {
+   "slug": "pardis",
+   "name_fa": "پویندگان پزشکی پردیس",
+   "name_en": "Pooyandegan Pezeshki Pardis (3Pardis)",
+   "aliases": [
+    "پویندگان پزشکی پردیس",
+    "پزشکی پردیس",
+    "3Pardis",
+    "Pooyandegan Pezeshki Pardis",
+    "Pooyandegan Pezeshki Pardis (3Pardis)"
+   ]
+  },
+  {
+   "slug": "kowsar",
+   "name_fa": "دانش سلامت کوثر",
+   "name_en": "Kowsar Medical (Danesh Salamat Kowsar)",
+   "aliases": [
+    "دانش سلامت کوثر",
+    "Kowsar Medical",
+    "Kowsar Medical (Danesh Salamat Kowsar)"
+   ]
+  },
+  {
+   "slug": "arad",
+   "name_fa": "صنایع ارتوپدی آراد طب توس",
+   "name_en": "Arad Teb Toos Orthopedic Industries",
+   "aliases": [
+    "صنایع ارتوپدی آراد طب توس",
+    "آراد طب توس",
+    "آرادطب توس",
+    "Arad Teb Toos",
+    "Arad Teb Toos Orthopedic Industries"
+   ]
+  },
+  {
+   "slug": "bonetech",
+   "name_fa": "مبتکران پارسیان درمان (بون‌تک)",
+   "name_en": "Mobtakeran Parsian Darman (Bone Tech)",
+   "aliases": [
+    "مبتکران پارسیان درمان (بون‌تک)",
+    "مبتکران پارسیان درمان",
+    "بون تک",
+    "بونتک",
+    "Bone Tech",
+    "BoneTech",
+    "Mobtakeran Parsian Darman (Bone Tech)"
+   ]
+  },
+  {
+   "slug": "dentus",
+   "name_fa": "دندان توس تهران (دنتوس)",
+   "name_en": "Dandan Toos Tehran (Dentus)",
+   "aliases": [
+    "دندان توس تهران (دنتوس)",
+    "دندان توس تهران",
+    "دنتوس",
+    "Dentus",
+    "Dandan Toos Tehran (Dentus)"
+   ]
+  },
+  {
+   "slug": "fakhrsina",
+   "name_fa": "فخر سینا",
+   "name_en": "Fakhr Sina",
+   "aliases": [
+    "فخر سینا",
+    "فخرسینا",
+    "Fakhr Sina",
+    "Fakhrsina"
+   ]
+  },
+  {
+   "slug": "payamed",
+   "name_fa": "صنایع پایامد الکترونیک",
+   "name_en": "Payamed Electronic Industries",
+   "aliases": [
+    "صنایع پایامد الکترونیک",
+    "پایامد الکترونیک",
+    "پایامد",
+    "Payamed",
+    "Payamed Electronic Industries"
+   ]
+  },
+  {
+   "slug": "pnp",
+   "name_fa": "پرتو نگار پرشیا",
+   "name_en": "Parto Negar Persia",
+   "aliases": [
+    "پرتو نگار پرشیا",
+    "پرتونگار پرشیا",
+    "پرتو نگار",
+    "Parto Negar Persia"
+   ]
+  },
+  {
+   "slug": "behyaar",
+   "name_fa": "بهیار صنعت سپاهان",
+   "name_en": "Behyaar Sanaat Sepahan",
+   "aliases": [
+    "بهیار صنعت سپاهان",
+    "بهیارصنعت سپاهان",
+    "Behyaar",
+    "Behyaar Sanaat Sepahan"
+   ]
+  },
+  {
+   "slug": "trust",
+   "name_fa": "تراست خاورمیانه",
+   "name_en": "Trust Middle East",
+   "aliases": [
+    "تراست خاورمیانه",
+    "Trust Middle East"
+   ]
+  },
+  {
+   "slug": "navidpn",
+   "name_fa": "نوید پرتو نما",
+   "name_en": "Navid Parto Nama",
+   "aliases": [
+    "نوید پرتو نما",
+    "نوید پرتونما",
+    "Navid Parto Nama"
+   ]
+  },
+  {
+   "slug": "aryateb",
+   "name_fa": "آریا طب فیروز",
+   "name_en": "Arya Teb Firouz",
+   "aliases": [
+    "آریا طب فیروز",
+    "آریاطب فیروز",
+    "Arya Teb Firouz"
+   ]
+  },
+  {
+   "slug": "sazgan",
+   "name_fa": "سازگان گستر",
+   "name_en": "Sazgan Gostar",
+   "aliases": [
+    "سازگان گستر",
+    "Sazgan Gostar"
+   ]
+  },
+  {
+   "slug": "avecinna",
+   "name_fa": "اوسینا",
+   "name_en": "Avecinna",
+   "aliases": [
+    "اوسینا",
+    "Avecinna"
+   ]
+  },
+  {
+   "slug": "dahian",
+   "name_fa": "داهیان پزشکی پیشرو",
+   "name_en": "Dahian Pezeshki Pishro",
+   "aliases": [
+    "داهیان پزشکی پیشرو",
+    "داهیان پزشکی",
+    "Dahian",
+    "Dahian Pezeshki Pishro"
+   ]
+  },
+  {
+   "slug": "nafasyar",
+   "name_fa": "نفس یار طب",
+   "name_en": "Nafas Yar Teb",
+   "aliases": [
+    "نفس یار طب",
+    "نفس‌یار طب",
+    "نفسیار طب",
+    "Nafas Yar Teb"
+   ]
+  },
+  {
+   "slug": "pooyanteb",
+   "name_fa": "پویان طب خادم",
+   "name_en": "Pooyan Teb Khadem",
+   "aliases": [
+    "پویان طب خادم",
+    "Pooyan Teb Khadem"
+   ]
+  },
+  {
+   "slug": "dpf",
+   "name_fa": "دانش پژوهش فجر",
+   "name_en": "Danesh Pajouhesh Fajr (DPF)",
+   "aliases": [
+    "دانش پژوهش فجر",
+    "Danesh Pajouhesh Fajr",
+    "DPF",
+    "Danesh Pajouhesh Fajr (DPF)"
+   ]
+  },
+  {
+   "slug": "enison",
+   "name_fa": "صنایع آزمایشگاهی و دارویی انیسان",
+   "name_en": "Enison Laboratory & Pharmaceutical Industries",
+   "aliases": [
+    "صنایع آزمایشگاهی و دارویی انیسان",
+    "صنایع آزمایشگاهی انیسان",
+    "انیسان",
+    "Enison",
+    "Enison Laboratory & Pharmaceutical Industries"
+   ]
+  },
+  {
+   "slug": "rima",
+   "name_fa": "زیست ابزار طب (ریما)",
+   "name_en": "Zist Abzar Teb (Rima)",
+   "aliases": [
+    "زیست ابزار طب (ریما)",
+    "زیست ابزار طب",
+    "کیت های تشخیصی ریما",
+    "Rima",
+    "Zist Abzar Teb (Rima)"
+   ]
+  },
+  {
+   "slug": "tritagene",
+   "name_fa": "تریتاژن زیست فناور",
+   "name_en": "Tritagene",
+   "aliases": [
+    "تریتاژن زیست فناور",
+    "تریتاژن",
+    "Tritagene"
+   ]
+  },
+  {
+   "slug": "pishtaz",
+   "name_fa": "پیشتاز طب زمان",
+   "name_en": "Pishtaz Teb Zaman",
+   "aliases": [
+    "پیشتاز طب زمان",
+    "پیشتازطب زمان",
+    "پیشتاز طب",
+    "Pishtaz Teb",
+    "Pishtaz Teb Zaman"
+   ]
+  },
+  {
+   "slug": "karpazir",
+   "name_fa": "کارپذیر پزشک ابزار",
+   "name_en": "Karpazir Pezeshk Abzar",
+   "aliases": [
+    "کارپذیر پزشک ابزار",
+    "Karpazir",
+    "Karpazir Pezeshk Abzar"
+   ]
+  },
+  {
+   "slug": "sinabed",
+   "name_fa": "سینا حمد آریا",
+   "name_en": "Sina Hamd Aria",
+   "aliases": [
+    "سینا حمد آریا",
+    "سینا حمدآریا",
+    "Sina Hamd Aria"
+   ]
+  },
+  {
+   "slug": "nakhbafan",
+   "name_fa": "نخ‌بافان حریر",
+   "name_en": "Nakhbafan Harir",
+   "aliases": [
+    "نخ‌بافان حریر",
+    "نخ بافان حریر",
+    "نخبافان حریر",
+    "Nakhbafan Harir"
+   ]
+  },
+  {
+   "slug": "novinmed",
+   "name_fa": "صنایع برق و الکترونیک نوین (مهندسی پزشکی نوین)",
+   "name_en": "Novin Medical Engineering",
+   "aliases": [
+    "صنایع برق و الکترونیک نوین (مهندسی پزشکی نوین)",
+    "صنایع برق و الکترونیک نوین",
+    "مهندسی پزشکی نوین",
+    "Novin Medical Engineering"
+   ]
+  },
+  {
+   "slug": "exon",
+   "name_fa": "تجهیزات الکترونیک اکسون",
+   "name_en": "Exon Medical Equipment",
+   "aliases": [
+    "تجهیزات الکترونیک اکسون",
+    "تجهیز الکترونیک اکسون",
+    "اکسون",
+    "Exon Medical",
+    "Exon Medical Equipment"
+   ]
+  },
+  {
+   "slug": "tavanafza",
+   "name_fa": "توان افزا",
+   "name_en": "Tavan Afza",
+   "aliases": [
+    "توان افزا",
+    "توان‌افزا",
+    "توانافزا",
+    "Tavan Afza"
+   ]
+  }
+ ]
+}
