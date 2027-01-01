@@ -1308,6 +1308,409 @@
     "شنگرف طب",
     "Shangaraf Teb Engineering"
    ]
+  },
+  {
+   "slug": "ehya-darman",
+   "name_fa": "احیا درمان پیشرفته",
+   "name_en": "Ehya Darman Pishrafteh",
+   "aliases": [
+    "احیا درمان پیشرفته",
+    "Ehya Darman Pishrafteh"
+   ]
+  },
+  {
+   "slug": "osveh-asia",
+   "name_fa": "ابزار پزشکی اسوه آسیا",
+   "name_en": "Osveh Asia Medical Instruments",
+   "aliases": [
+    "ابزار پزشکی اسوه آسیا",
+    "Osveh Asia Medical Instruments"
+   ]
+  },
+  {
+   "slug": "electro-saze-damoon",
+   "name_fa": "الکترو سازه دامون",
+   "name_en": "Electro Saze Damoon",
+   "aliases": [
+    "الکترو سازه دامون",
+    "Electro Saze Damoon"
+   ]
+  },
+  {
+   "slug": "electronic-bartar",
+   "name_fa": "الکترونیک برتر",
+   "name_en": "Electronic Bartar (PEC Healthcare)",
+   "aliases": [
+    "الکترونیک برتر",
+    "Electronic Bartar (PEC Healthcare)",
+    "Electronic Bartar",
+    "PEC Healthcare"
+   ]
+  },
+  {
+   "slug": "nasir-bioprocessing",
+   "name_fa": "زیست پردازش نصیر",
+   "name_en": "Nasir Bio-Processing (Zistel)",
+   "aliases": [
+    "زیست پردازش نصیر",
+    "Nasir Bio-Processing (Zistel)",
+    "Nasir Bio-Processing",
+    "Zistel"
+   ]
+  },
+  {
+   "slug": "saramad-teb-parayeh",
+   "name_fa": "سرآمد طب پارایه",
+   "name_en": "Saramad Teb Parayeh",
+   "aliases": [
+    "سرآمد طب پارایه",
+    "Saramad Teb Parayeh"
+   ]
+  },
+  {
+   "slug": "negar-andishgan",
+   "name_fa": "طراحی نگار اندیشگان",
+   "name_en": "Negar Andishgan",
+   "aliases": [
+    "طراحی نگار اندیشگان",
+    "Negar Andishgan"
+   ]
+  },
+  {
+   "slug": "tanin-pardaz-pasargad",
+   "name_fa": "طنین پرداز پاسارگاد",
+   "name_en": "Tanin Pardaz Pasargad",
+   "aliases": [
+    "طنین پرداز پاسارگاد",
+    "Tanin Pardaz Pasargad"
+   ]
+  },
+  {
+   "slug": "fonoon-teb-naghsh-jahan",
+   "name_fa": "فنون طب نقش جهان",
+   "name_en": "Fonoon Teb Naghsh Jahan",
+   "aliases": [
+    "فنون طب نقش جهان",
+    "Fonoon Teb Naghsh Jahan"
+   ]
+  },
+  {
+   "slug": "med-fanavaran-plus",
+   "name_fa": "مد فناوران پلاس",
+   "name_en": "Med Fanavaran Plus (SIMUT Medical)",
+   "aliases": [
+    "مد فناوران پلاس",
+    "Med Fanavaran Plus (SIMUT Medical)",
+    "Med Fanavaran Plus",
+    "SIMUT Medical"
+   ]
+  },
+  {
+   "slug": "madar-salamat",
+   "name_fa": "مدار سلامت",
+   "name_en": "Madar Salamat",
+   "aliases": [
+    "مدار سلامت",
+    "Madar Salamat"
+   ]
+  },
+  {
+   "slug": "media-kavosh",
+   "name_fa": "مدیا کاوش",
+   "name_en": "Media Kavosh (Medika)",
+   "aliases": [
+    "مدیا کاوش",
+    "Media Kavosh (Medika)",
+    "Media Kavosh",
+    "Medika"
+   ]
+  },
+  {
+   "slug": "nabz-hoshmand-salamat",
+   "name_fa": "نبض هوشمند سلامت",
+   "name_en": "Nabz Smart Health",
+   "aliases": [
+    "نبض هوشمند سلامت",
+    "Nabz Smart Health"
+   ]
+  },
+  {
+   "slug": "arman-giti-vira",
+   "name_fa": "آرمان گیتی ویرا نوین",
+   "name_en": "Arman Giti Vira Novin",
+   "aliases": [
+    "آرمان گیتی ویرا نوین",
+    "Arman Giti Vira Novin"
+   ]
+  },
+  {
+   "slug": "arnica-fam-parand",
+   "name_fa": "آرنیکا فام پرند",
+   "name_en": "Arnica Fam Parand",
+   "aliases": [
+    "آرنیکا فام پرند",
+    "Arnica Fam Parand"
+   ]
+  },
+  {
+   "slug": "sana-shafa-raspina",
+   "name_fa": "سانا شفا بخش راسپینا",
+   "name_en": "Sana Shafa Bakhsh Raspina (Ortanes)",
+   "aliases": [
+    "سانا شفا بخش راسپینا",
+    "Sana Shafa Bakhsh Raspina (Ortanes)",
+    "Sana Shafa Bakhsh Raspina",
+    "Ortanes"
+   ]
+  },
+  {
+   "slug": "salamat-gostaran-pardis",
+   "name_fa": "سلامت گستران پردیس پارت",
+   "name_en": "Salamat Gostaran Pardis Part",
+   "aliases": [
+    "سلامت گستران پردیس پارت",
+    "Salamat Gostaran Pardis Part"
+   ]
+  },
+  {
+   "slug": "tarah-tajhiz-pooyesh",
+   "name_fa": "طراح تجهیز پویش مانا",
+   "name_en": "Tarah Tajhiz Pooyesh Mana",
+   "aliases": [
+    "طراح تجهیز پویش مانا",
+    "Tarah Tajhiz Pooyesh Mana"
+   ]
+  },
+  {
+   "slug": "moj-pardaz-tasvir",
+   "name_fa": "موج پرداز تصویر",
+   "name_en": "Moj Pardaz Tasvir (MPTC)",
+   "aliases": [
+    "موج پرداز تصویر",
+    "Moj Pardaz Tasvir (MPTC)",
+    "Moj Pardaz Tasvir",
+    "MPTC"
+   ]
+  },
+  {
+   "slug": "parmedic",
+   "name_fa": "پارمدیک",
+   "name_en": "Parmedic",
+   "aliases": [
+    "پارمدیک",
+    "Parmedic"
+   ]
+  },
+  {
+   "slug": "piyavar",
+   "name_fa": "پیاوار",
+   "name_en": "Piyavar Group",
+   "aliases": [
+    "پیاوار",
+    "Piyavar Group"
+   ]
+  },
+  {
+   "slug": "kimia-gohar-mehr",
+   "name_fa": "کیمیا گهر مهر",
+   "name_en": "Kimia Gohar Mehr",
+   "aliases": [
+    "کیمیا گهر مهر",
+    "Kimia Gohar Mehr"
+   ]
+  },
+  {
+   "slug": "arman-tajhiz-medisa",
+   "name_fa": "آرمان تجهیز مدیسا",
+   "name_en": "Arman Tajhiz Medisa (Aramed)",
+   "aliases": [
+    "آرمان تجهیز مدیسا",
+    "Arman Tajhiz Medisa (Aramed)",
+    "Arman Tajhiz Medisa",
+    "Aramed"
+   ]
+  },
+  {
+   "slug": "arman-emdad-kimia",
+   "name_fa": "آرمان پروژه امداد کیمیای سلامت",
+   "name_en": "Arman Pazhouh Emdad Kimia Salamat",
+   "aliases": [
+    "آرمان پروژه امداد کیمیای سلامت",
+    "Arman Pazhouh Emdad Kimia Salamat"
+   ]
+  },
+  {
+   "slug": "aria-barman-ilia",
+   "name_fa": "آریا بارمان ایلیا",
+   "name_en": "Aria Barman Ilia",
+   "aliases": [
+    "آریا بارمان ایلیا",
+    "Aria Barman Ilia"
+   ]
+  },
+  {
+   "slug": "aria-tajhiz-ebnesina",
+   "name_fa": "آریا تجهیز ابن سینا",
+   "name_en": "Aria Tajhiz Ebne Sina (KMT Group)",
+   "aliases": [
+    "آریا تجهیز ابن سینا",
+    "Aria Tajhiz Ebne Sina (KMT Group)",
+    "Aria Tajhiz Ebne Sina",
+    "KMT Group"
+   ]
+  },
+  {
+   "slug": "span-gostar-parsian",
+   "name_fa": "اسپان گستر پارسیان",
+   "name_en": "Span Gostar Parsian",
+   "aliases": [
+    "اسپان گستر پارسیان",
+    "Span Gostar Parsian"
+   ]
+  },
+  {
+   "slug": "shokooh-darman-yaran",
+   "name_fa": "تولیدی شکوه درمان یاران ایرانیان",
+   "name_en": "Shokooh Darman Yaran Iranian",
+   "aliases": [
+    "تولیدی شکوه درمان یاران ایرانیان",
+    "شکوه درمان یاران ایرانیان",
+    "Shokooh Darman Yaran Iranian"
+   ]
+  },
+  {
+   "slug": "zifen",
+   "name_fa": "زیفن",
+   "name_en": "Zifen",
+   "aliases": [
+    "زیفن",
+    "Zifen"
+   ]
+  },
+  {
+   "slug": "arian-sorang",
+   "name_fa": "شرکت آریان سرنگ",
+   "name_en": "Arian Sorang",
+   "aliases": [
+    "شرکت آریان سرنگ",
+    "آریان سرنگ",
+    "Arian Sorang"
+   ]
+  },
+  {
+   "slug": "atlas-sorang",
+   "name_fa": "شرکت اطلس سرنگ",
+   "name_en": "Atlas Sorang",
+   "aliases": [
+    "شرکت اطلس سرنگ",
+    "اطلس سرنگ",
+    "Atlas Sorang"
+   ]
+  },
+  {
+   "slug": "ilam-sorang",
+   "name_fa": "شرکت ایلام سرنگ",
+   "name_en": "Ilam Sorang",
+   "aliases": [
+    "شرکت ایلام سرنگ",
+    "ایلام سرنگ",
+    "Ilam Sorang"
+   ]
+  },
+  {
+   "slug": "alvand-shimi-tuyserkan",
+   "name_fa": "شرکت تولیدی الوند شیمی تویسرکان",
+   "name_en": "Alvand Shimi Tuyserkan",
+   "aliases": [
+    "شرکت تولیدی الوند شیمی تویسرکان",
+    "تولیدی الوند شیمی تویسرکان",
+    "Alvand Shimi Tuyserkan"
+   ]
+  },
+  {
+   "slug": "sorang-shafa",
+   "name_fa": "شرکت سرنگ شفا",
+   "name_en": "Sorang Shafa",
+   "aliases": [
+    "شرکت سرنگ شفا",
+    "سرنگ شفا",
+    "Sorang Shafa"
+   ]
+  },
+  {
+   "slug": "homa-sorang",
+   "name_fa": "شرکت هما سرنگ",
+   "name_en": "Homa Sorang",
+   "aliases": [
+    "شرکت هما سرنگ",
+    "هما سرنگ",
+    "Homa Sorang"
+   ]
+  },
+  {
+   "slug": "ata-teb-novin",
+   "name_fa": "عطا طب نوین",
+   "name_en": "Ata Teb Novin",
+   "aliases": [
+    "عطا طب نوین",
+    "Ata Teb Novin"
+   ]
+  },
+  {
+   "slug": "raya-salamat-parsian",
+   "name_fa": "فناوران پزشکی رایا سلامت پارسیان",
+   "name_en": "Raya Salamat Parsian Medical Tech",
+   "aliases": [
+    "فناوران پزشکی رایا سلامت پارسیان",
+    "Raya Salamat Parsian Medical Tech"
+   ]
+  },
+  {
+   "slug": "mahan-med-kish",
+   "name_fa": "مهان مد میمه کیش",
+   "name_en": "Mahan Med Meymeh Kish",
+   "aliases": [
+    "مهان مد میمه کیش",
+    "Mahan Med Meymeh Kish"
+   ]
+  },
+  {
+   "slug": "parsian-teb-zaman",
+   "name_fa": "مهندسی پارسیان طب زمان",
+   "name_en": "Parsian Teb Zaman Engineering",
+   "aliases": [
+    "مهندسی پارسیان طب زمان",
+    "پارسیان طب زمان",
+    "Parsian Teb Zaman Engineering"
+   ]
+  },
+  {
+   "slug": "milad-parnia-iranian",
+   "name_fa": "میلاد پرنیا ایرانیان",
+   "name_en": "Milad Parnia Iranian",
+   "aliases": [
+    "میلاد پرنیا ایرانیان",
+    "Milad Parnia Iranian"
+   ]
+  },
+  {
+   "slug": "nano-sakhtar-kanaan",
+   "name_fa": "نانو ساختار کنعان",
+   "name_en": "Nano Sakhtar Kanaan (KNS)",
+   "aliases": [
+    "نانو ساختار کنعان",
+    "Nano Sakhtar Kanaan (KNS)",
+    "Nano Sakhtar Kanaan"
+   ]
+  },
+  {
+   "slug": "novin-band-isfahan",
+   "name_fa": "نوین باند اصفهان",
+   "name_en": "Novin Band Isfahan",
+   "aliases": [
+    "نوین باند اصفهان",
+    "Novin Band Isfahan"
+   ]
   }
  ]
 }
