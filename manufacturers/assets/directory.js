@@ -233,8 +233,8 @@
   });
 
   // Load metadata + 4 chunks in parallel
-  cnt.textContent="در حال بارگذاری اطلاعات ۸٬۵۷۴ شرکت...";
-  fetch("data/index-meta.json?v=20270101")
+  cnt.textContent="در حال بارگذاری اطلاعات ۸٬۵۸۵ شرکت...";
+  fetch("data/index-meta.json?v=20270102-imed8585")
     .then(function(r){ return r.json(); })
     .then(function(meta){
       META=meta;
@@ -250,7 +250,7 @@
         fc.appendChild(opt);
       });
       return Promise.all(meta.chunks.map(function(fn){
-        return fetch("data/"+fn+"?v=20270101").then(function(r){return r.json();});
+        return fetch("data/"+fn+"?v=20270102-imed8585").then(function(r){return r.json();});
       }));
     })
     .then(function(chunks){
