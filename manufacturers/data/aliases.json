@@ -1,5 +1,5 @@
 {
- "note": "Aliases (Persian and English names and common short forms) used by assets/company-linker.js to link company mentions in news text to manufacturers/company/<slug>.html. Short forms that are also ordinary words or place names (e.g. ورید، کوثر، پردیس، سها، ریما، نوین) are deliberately left out to avoid false links.",
+ "note": "Aliases (full company names and multi-word brand names only) used by assets/company-linker.js to link company mentions in news text to manufacturers/company/<slug>.html. Single generic words and short names are excluded to prevent false matches.",
  "profile_path": "company/{slug}.html",
  "companies": [
   {
@@ -8,12 +8,9 @@
    "name_en": "Abadis Med (Abadis Medical Reservoirs)",
    "aliases": [
     "مخازن طبی آبادیس",
-    "آبادیس مد",
-    "آبادیس",
+    "Abadis Med (Abadis Medical Reservoirs)",
     "Abadis Med",
-    "Abadis Medical Reservoirs",
-    "Abadis",
-    "Abadis Med (Abadis Medical Reservoirs)"
+    "Abadis Medical Reservoirs"
    ]
   },
   {
@@ -22,9 +19,6 @@
    "name_en": "Varid Medical Production Group",
    "aliases": [
     "گروه تولیدی پزشکی ورید",
-    "تولیدی پزشکی ورید",
-    "پزشکی ورید",
-    "Varid",
     "Varid Medical Production Group"
    ]
   },
@@ -33,13 +27,9 @@
    "name_fa": "تجهیزات پزشکی هلال ایران (سها)",
    "name_en": "Helal Iran Medical Devices (Soha)",
    "aliases": [
-    "تجهیزات پزشکی هلال ایران (سها)",
     "تجهیزات پزشکی هلال ایران",
     "هلال ایران",
-    "سها مدیکال",
-    "Helal Iran Medical Devices",
-    "Soha",
-    "Helal Iran Medical Devices (Soha)"
+    "Helal Iran Medical Devices"
    ]
   },
   {
@@ -47,10 +37,7 @@
    "name_fa": "ساخت وسایل پزشکی ایران (سوپا)",
    "name_en": "Supa Medical Devices",
    "aliases": [
-    "ساخت وسایل پزشکی ایران (سوپا)",
     "ساخت وسایل پزشکی ایران",
-    "سوپا",
-    "Supa",
     "Supa Medical Devices"
    ]
   },
@@ -61,10 +48,7 @@
    "aliases": [
     "تولیدی باندهای پزشکی ایران",
     "باندهای پزشکی ایران",
-    "باندهای پزشکی",
-    "Bandhaye Pezeshki",
-    "BPI",
-    "Bandhaye Pezeshki Iran (BPI)"
+    "Bandhaye Pezeshki Iran"
    ]
   },
   {
@@ -73,9 +57,7 @@
    "name_en": "Dibanik Altin (Medoxin)",
    "aliases": [
     "دیبانیک آلتین",
-    "Dibanik Altin",
-    "Medoxin",
-    "Dibanik Altin (Medoxin)"
+    "Dibanik Altin"
    ]
   },
   {
@@ -84,10 +66,8 @@
    "name_en": "D.G. Dena",
    "aliases": [
     "دی‌جی دنا",
-    "دی جی دنا",
-    "دیجی دنا",
     "D.G. Dena",
-    "DG Dena"
+    "داده گستران دنا"
    ]
   },
   {
@@ -105,8 +85,6 @@
    "name_en": "Farazma Tahhigh",
    "aliases": [
     "فرآزما تحقیق",
-    "فراآزما تحقیق",
-    "Farazma",
     "Farazma Tahhigh"
    ]
   },
@@ -116,7 +94,6 @@
    "name_en": "Pharmed Polymer Rayan",
    "aliases": [
     "فارمد پلیمر رایان",
-    "فارمد پلیمر",
     "Pharmed Polymer Rayan"
    ]
   },
@@ -125,10 +102,7 @@
    "name_fa": "آوان طب",
    "name_en": "AVANteb",
    "aliases": [
-    "آوان طب",
-    "آوانطب",
-    "AVANteb",
-    "Avan Teb"
+    "آوان طب"
    ]
   },
   {
@@ -137,7 +111,6 @@
    "name_en": "Gohar Shafa",
    "aliases": [
     "گوهر شفا",
-    "گوهرشفا",
     "Gohar Shafa"
    ]
   },
@@ -156,8 +129,6 @@
    "name_en": "Farafan Engineering",
    "aliases": [
     "مهندسی فرافن",
-    "فرافن",
-    "Farafan",
     "Farafan Engineering"
    ]
   },
@@ -167,9 +138,8 @@
    "name_en": "Arvand Fan Pars",
    "aliases": [
     "آروند فن پارس",
-    "آروندفن پارس",
-    "آروند فن",
-    "Arvand Fan Pars"
+    "Arvand Fan Pars",
+    "شرکت آروند فن پارس"
    ]
   },
   {
@@ -178,10 +148,7 @@
    "name_en": "Pooyandegan Pezeshki Pardis (3Pardis)",
    "aliases": [
     "پویندگان پزشکی پردیس",
-    "پزشکی پردیس",
-    "3Pardis",
-    "Pooyandegan Pezeshki Pardis",
-    "Pooyandegan Pezeshki Pardis (3Pardis)"
+    "Pooyandegan Pezeshki Pardis"
    ]
   },
   {
@@ -190,8 +157,9 @@
    "name_en": "Kowsar Medical (Danesh Salamat Kowsar)",
    "aliases": [
     "دانش سلامت کوثر",
+    "Kowsar Medical (Danesh Salamat Kowsar)",
     "Kowsar Medical",
-    "Kowsar Medical (Danesh Salamat Kowsar)"
+    "Danesh Salamat Kowsar"
    ]
   },
   {
@@ -200,9 +168,7 @@
    "name_en": "Arad Teb Toos Orthopedic Industries",
    "aliases": [
     "صنایع ارتوپدی آراد طب توس",
-    "آراد طب توس",
-    "آرادطب توس",
-    "Arad Teb Toos",
+    "ارتوپدی آراد طب توس",
     "Arad Teb Toos Orthopedic Industries"
    ]
   },
@@ -211,13 +177,10 @@
    "name_fa": "مبتکران پارسیان درمان (بون‌تک)",
    "name_en": "Mobtakeran Parsian Darman (Bone Tech)",
    "aliases": [
-    "مبتکران پارسیان درمان (بون‌تک)",
     "مبتکران پارسیان درمان",
-    "بون تک",
-    "بونتک",
-    "Bone Tech",
-    "BoneTech",
-    "Mobtakeran Parsian Darman (Bone Tech)"
+    "Mobtakeran Parsian Darman (Bone Tech)",
+    "Mobtakeran Parsian Darman",
+    "Bone Tech"
    ]
   },
   {
@@ -225,11 +188,8 @@
    "name_fa": "دندان توس تهران (دنتوس)",
    "name_en": "Dandan Toos Tehran (Dentus)",
    "aliases": [
-    "دندان توس تهران (دنتوس)",
     "دندان توس تهران",
-    "دنتوس",
-    "Dentus",
-    "Dandan Toos Tehran (Dentus)"
+    "Dandan Toos Tehran"
    ]
   },
   {
@@ -238,9 +198,7 @@
    "name_en": "Fakhr Sina",
    "aliases": [
     "فخر سینا",
-    "فخرسینا",
-    "Fakhr Sina",
-    "Fakhrsina"
+    "Fakhr Sina"
    ]
   },
   {
@@ -250,8 +208,6 @@
    "aliases": [
     "صنایع پایامد الکترونیک",
     "پایامد الکترونیک",
-    "پایامد",
-    "Payamed",
     "Payamed Electronic Industries"
    ]
   },
@@ -261,8 +217,6 @@
    "name_en": "Parto Negar Persia",
    "aliases": [
     "پرتو نگار پرشیا",
-    "پرتونگار پرشیا",
-    "پرتو نگار",
     "Parto Negar Persia"
    ]
   },
@@ -272,8 +226,6 @@
    "name_en": "Behyaar Sanaat Sepahan",
    "aliases": [
     "بهیار صنعت سپاهان",
-    "بهیارصنعت سپاهان",
-    "Behyaar",
     "Behyaar Sanaat Sepahan"
    ]
   },
@@ -283,7 +235,8 @@
    "name_en": "Trust Middle East",
    "aliases": [
     "تراست خاورمیانه",
-    "Trust Middle East"
+    "Trust Middle East",
+    "بین المللی تراست خاورمیانه"
    ]
   },
   {
@@ -292,7 +245,6 @@
    "name_en": "Navid Parto Nama",
    "aliases": [
     "نوید پرتو نما",
-    "نوید پرتونما",
     "Navid Parto Nama"
    ]
   },
@@ -302,7 +254,6 @@
    "name_en": "Arya Teb Firouz",
    "aliases": [
     "آریا طب فیروز",
-    "آریاطب فیروز",
     "Arya Teb Firouz"
    ]
   },
@@ -312,7 +263,8 @@
    "name_en": "Sazgan Gostar",
    "aliases": [
     "سازگان گستر",
-    "Sazgan Gostar"
+    "Sazgan Gostar",
+    "مهندسی سازگان گستر"
    ]
   },
   {
@@ -320,8 +272,7 @@
    "name_fa": "اوسینا",
    "name_en": "Avecinna",
    "aliases": [
-    "اوسینا",
-    "Avecinna"
+    "شرکت اوسینا"
    ]
   },
   {
@@ -330,8 +281,6 @@
    "name_en": "Dahian Pezeshki Pishro",
    "aliases": [
     "داهیان پزشکی پیشرو",
-    "داهیان پزشکی",
-    "Dahian",
     "Dahian Pezeshki Pishro"
    ]
   },
@@ -341,8 +290,6 @@
    "name_en": "Nafas Yar Teb",
    "aliases": [
     "نفس یار طب",
-    "نفس‌یار طب",
-    "نفسیار طب",
     "Nafas Yar Teb"
    ]
   },
@@ -361,9 +308,7 @@
    "name_en": "Danesh Pajouhesh Fajr (DPF)",
    "aliases": [
     "دانش پژوهش فجر",
-    "Danesh Pajouhesh Fajr",
-    "DPF",
-    "Danesh Pajouhesh Fajr (DPF)"
+    "Danesh Pajouhesh Fajr"
    ]
   },
   {
@@ -372,9 +317,7 @@
    "name_en": "Enison Laboratory & Pharmaceutical Industries",
    "aliases": [
     "صنایع آزمایشگاهی و دارویی انیسان",
-    "صنایع آزمایشگاهی انیسان",
-    "انیسان",
-    "Enison",
+    "آزمایشگاهی و دارویی انیسان",
     "Enison Laboratory & Pharmaceutical Industries"
    ]
   },
@@ -383,11 +326,8 @@
    "name_fa": "زیست ابزار طب (ریما)",
    "name_en": "Zist Abzar Teb (Rima)",
    "aliases": [
-    "زیست ابزار طب (ریما)",
     "زیست ابزار طب",
-    "کیت های تشخیصی ریما",
-    "Rima",
-    "Zist Abzar Teb (Rima)"
+    "Zist Abzar Teb"
    ]
   },
   {
@@ -395,9 +335,7 @@
    "name_fa": "تریتاژن زیست فناور",
    "name_en": "Tritagene",
    "aliases": [
-    "تریتاژن زیست فناور",
-    "تریتاژن",
-    "Tritagene"
+    "تریتاژن زیست فناور"
    ]
   },
   {
@@ -406,9 +344,6 @@
    "name_en": "Pishtaz Teb Zaman",
    "aliases": [
     "پیشتاز طب زمان",
-    "پیشتازطب زمان",
-    "پیشتاز طب",
-    "Pishtaz Teb",
     "Pishtaz Teb Zaman"
    ]
   },
@@ -418,7 +353,6 @@
    "name_en": "Karpazir Pezeshk Abzar",
    "aliases": [
     "کارپذیر پزشک ابزار",
-    "Karpazir",
     "Karpazir Pezeshk Abzar"
    ]
   },
@@ -428,7 +362,6 @@
    "name_en": "Sina Hamd Aria",
    "aliases": [
     "سینا حمد آریا",
-    "سینا حمدآریا",
     "Sina Hamd Aria"
    ]
   },
@@ -438,8 +371,6 @@
    "name_en": "Nakhbafan Harir",
    "aliases": [
     "نخ‌بافان حریر",
-    "نخ بافان حریر",
-    "نخبافان حریر",
     "Nakhbafan Harir"
    ]
   },
@@ -451,7 +382,9 @@
     "صنایع برق و الکترونیک نوین (مهندسی پزشکی نوین)",
     "صنایع برق و الکترونیک نوین",
     "مهندسی پزشکی نوین",
-    "Novin Medical Engineering"
+    "برق و الکترونیک نوین",
+    "Novin Medical Engineering",
+    "مهندسی صنایع برق و الکترونیک نوین"
    ]
   },
   {
@@ -460,9 +393,6 @@
    "name_en": "Exon Medical Equipment",
    "aliases": [
     "تجهیزات الکترونیک اکسون",
-    "تجهیز الکترونیک اکسون",
-    "اکسون",
-    "Exon Medical",
     "Exon Medical Equipment"
    ]
   },
@@ -472,8 +402,6 @@
    "name_en": "Tavan Afza",
    "aliases": [
     "توان افزا",
-    "توان‌افزا",
-    "توانافزا",
     "Tavan Afza"
    ]
   },
@@ -487,7 +415,8 @@
     "حلما طب",
     "Baspar Sanat Fakher (Helma Teb)",
     "Baspar Sanat Fakher",
-    "Helma Teb"
+    "Helma Teb",
+    "مهندسی بسپار صنعت فاخر"
    ]
   },
   {
@@ -496,7 +425,8 @@
    "name_en": "Saba Tajhiz Iranian",
    "aliases": [
     "صبا تجهیز ایرانیان",
-    "Saba Tajhiz Iranian"
+    "Saba Tajhiz Iranian",
+    "بازرگانی ایفا صبا تجهیز"
    ]
   },
   {
@@ -505,7 +435,8 @@
    "name_en": "Ava Pezeshk",
    "aliases": [
     "آوا پزشک",
-    "Ava Pezeshk"
+    "Ava Pezeshk",
+    "گروه آوا پزشک"
    ]
   },
   {
@@ -513,9 +444,7 @@
    "name_fa": "سپید تن پرنیان پویش (کیورد)",
    "name_en": "Sepid Tan Parniyan Pouyesh (Cured Medical)",
    "aliases": [
-    "سپید تن پرنیان پویش (کیورد)",
     "سپید تن پرنیان پویش",
-    "کیورد",
     "Sepid Tan Parniyan Pouyesh (Cured Medical)",
     "Sepid Tan Parniyan Pouyesh",
     "Cured Medical"
@@ -528,7 +457,8 @@
    "aliases": [
     "مهندسی فرسار تجارت",
     "فرسار تجارت",
-    "Farsar Tejarat Engineering"
+    "Farsar Tejarat Engineering",
+    "مهندسی فرسارتجارت"
    ]
   },
   {
@@ -536,12 +466,8 @@
    "name_fa": "طب و پلیمر (مدیپل)",
    "name_en": "Teb & Polymer (Medipol)",
    "aliases": [
-    "طب و پلیمر (مدیپل)",
     "طب و پلیمر",
-    "مدیپل",
-    "Teb & Polymer (Medipol)",
-    "Teb & Polymer",
-    "Medipol"
+    "Teb & Polymer"
    ]
   },
   {
@@ -567,7 +493,7 @@
    "name_fa": "درمانگر",
    "name_en": "Darmangar",
    "aliases": [
-    "Darmangar"
+    "شرکت درمانگر"
    ]
   },
   {
@@ -577,7 +503,6 @@
    "aliases": [
     "صنایع پزشکی تک نوع خاورمیانه",
     "تک نوع خاورمیانه",
-    "پزشکی تک نوع خاورمیانه",
     "Takno Khavarmianeh Medical Industries"
    ]
   },
@@ -586,12 +511,8 @@
    "name_fa": "کامیاب طب نوین سینا (دیابان)",
    "name_en": "Kamyab Teb Novin Sina (Diaban)",
    "aliases": [
-    "کامیاب طب نوین سینا (دیابان)",
     "کامیاب طب نوین سینا",
-    "دیابان",
-    "Kamyab Teb Novin Sina (Diaban)",
-    "Kamyab Teb Novin Sina",
-    "Diaban"
+    "Kamyab Teb Novin Sina"
    ]
   },
   {
@@ -619,13 +540,12 @@
    "name_fa": "مهندسی سلامت یارحکیم (مسیح)",
    "name_en": "Salamat Yar Hakim (Masstec Medical)",
    "aliases": [
-    "مهندسی سلامت یارحکیم (مسیح)",
     "مهندسی سلامت یارحکیم",
-    "مسیح",
     "سلامت یارحکیم",
     "Salamat Yar Hakim (Masstec Medical)",
     "Salamat Yar Hakim",
-    "Masstec Medical"
+    "Masstec Medical",
+    "مهندسی سلامت یار حکیم"
    ]
   },
   {
@@ -683,7 +603,8 @@
     "دستکش حریر ایران",
     "Dastkesh Harir Iran (Harir Glove)",
     "Dastkesh Harir Iran",
-    "Harir Glove"
+    "Harir Glove",
+    "تولیدی دستکش حریر ایران"
    ]
   },
   {
@@ -731,12 +652,8 @@
    "name_fa": "مدی تک سیس (کنسرسیوم دیالیز ایران)",
    "name_en": "Meditechsys (Iran Dialysis Consortium)",
    "aliases": [
-    "مدی تک سیس (کنسرسیوم دیالیز ایران)",
     "مدی تک سیس",
-    "کنسرسیوم دیالیز ایران",
-    "Meditechsys (Iran Dialysis Consortium)",
-    "Meditechsys",
-    "Iran Dialysis Consortium"
+    "شرکت مدی تک سیس"
    ]
   },
   {
@@ -774,7 +691,8 @@
     "پارس سرنگ",
     "Pars Sorang (Pars Syringe)",
     "Pars Sorang",
-    "Pars Syringe"
+    "Pars Syringe",
+    "تولیدی پارس سرنگ"
    ]
   },
   {
@@ -783,7 +701,8 @@
    "name_en": "Maad Zist Fanavar International",
    "aliases": [
     "ماد زیست فن‌آور بین‌الملل",
-    "Maad Zist Fanavar International"
+    "Maad Zist Fanavar International",
+    "ماد زیست فن آور بین الملل"
    ]
   },
   {
@@ -801,8 +720,8 @@
    "name_en": "Pol Ideal Tajhiz (PIT)",
    "aliases": [
     "پل ایده‌آل تجهیز",
-    "Pol Ideal Tajhiz (PIT)",
-    "Pol Ideal Tajhiz"
+    "Pol Ideal Tajhiz",
+    "پل ایده آل تجهیز"
    ]
   },
   {
@@ -839,12 +758,8 @@
    "name_fa": "دایا دانش گستر آرمان (بیتامد)",
    "name_en": "Daya Danesh Gostar Arman (Bitamed)",
    "aliases": [
-    "دایا دانش گستر آرمان (بیتامد)",
     "دایا دانش گستر آرمان",
-    "بیتامد",
-    "Daya Danesh Gostar Arman (Bitamed)",
-    "Daya Danesh Gostar Arman",
-    "Bitamed"
+    "Daya Danesh Gostar Arman"
    ]
   },
   {
@@ -852,12 +767,9 @@
    "name_fa": "سخت‌کوشان آوای گل نرگس (مدسکوپ)",
    "name_en": "Sakht Koushan Avaye Gol Narges (Medescop)",
    "aliases": [
-    "سخت‌کوشان آوای گل نرگس (مدسکوپ)",
     "سخت‌کوشان آوای گل نرگس",
-    "مدسکوپ",
-    "Sakht Koushan Avaye Gol Narges (Medescop)",
     "Sakht Koushan Avaye Gol Narges",
-    "Medescop"
+    "سخت کوشان آوای گل نرگس"
    ]
   },
   {
@@ -865,12 +777,8 @@
    "name_fa": "طبا زیست پلیمر (تریتا)",
    "name_en": "Teba Zist Polymer (Treetta)",
    "aliases": [
-    "طبا زیست پلیمر (تریتا)",
     "طبا زیست پلیمر",
-    "تریتا",
-    "Teba Zist Polymer (Treetta)",
-    "Teba Zist Polymer",
-    "Treetta"
+    "Teba Zist Polymer"
    ]
   },
   {
@@ -898,8 +806,7 @@
    "name_en": "Melorin",
    "aliases": [
     "تولیدی و بازرگانی ملورین",
-    "و بازرگانی ملورین",
-    "Melorin"
+    "و بازرگانی ملورین"
    ]
   },
   {
@@ -907,12 +814,8 @@
    "name_fa": "نو ایده اندیشان ماشین‌سازی حسینی (نیامش)",
    "name_en": "No Ideh Andishan Machine Sazi Hosseini (NIAMSH)",
    "aliases": [
-    "نو ایده اندیشان ماشین‌سازی حسینی (نیامش)",
     "نو ایده اندیشان ماشین‌سازی حسینی",
-    "نیامش",
-    "No Ideh Andishan Machine Sazi Hosseini (NIAMSH)",
-    "No Ideh Andishan Machine Sazi Hosseini",
-    "NIAMSH"
+    "No Ideh Andishan Machine Sazi Hosseini"
    ]
   },
   {
@@ -920,9 +823,7 @@
    "name_fa": "پارس سینوهه پاد (PSP)",
    "name_en": "Pars Sinuhe Pad (PSP)",
    "aliases": [
-    "پارس سینوهه پاد (PSP)",
     "پارس سینوهه پاد",
-    "Pars Sinuhe Pad (PSP)",
     "Pars Sinuhe Pad"
    ]
   },
@@ -932,7 +833,8 @@
    "name_en": "Asia Jarrah Pishro",
    "aliases": [
     "آسیا جراح پیشرو",
-    "Asia Jarrah Pishro"
+    "Asia Jarrah Pishro",
+    "آسیاجراح پیشرو"
    ]
   },
   {
@@ -949,12 +851,8 @@
    "name_fa": "ارشین سلامت سپنتا (بایوترن)",
    "name_en": "Arshin Salamat Sepanta (Bioturn)",
    "aliases": [
-    "ارشین سلامت سپنتا (بایوترن)",
     "ارشین سلامت سپنتا",
-    "بایوترن",
-    "Arshin Salamat Sepanta (Bioturn)",
-    "Arshin Salamat Sepanta",
-    "Bioturn"
+    "Arshin Salamat Sepanta"
    ]
   },
   {
@@ -989,12 +887,8 @@
    "name_fa": "پیشگام ایده‌آل خاورمیانه (پیک‌مد)",
    "name_en": "Pishgam Ideal Khavarmianeh (PikMed)",
    "aliases": [
-    "پیشگام ایده‌آل خاورمیانه (پیک‌مد)",
     "پیشگام ایده‌آل خاورمیانه",
-    "پیک‌مد",
-    "Pishgam Ideal Khavarmianeh (PikMed)",
-    "Pishgam Ideal Khavarmianeh",
-    "PikMed"
+    "Pishgam Ideal Khavarmianeh"
    ]
   },
   {
@@ -1002,12 +896,8 @@
    "name_fa": "کیفیت پژوهان کارا (کیمکس)",
    "name_en": "Keyfiyat Pajouhan Kara (Kmax)",
    "aliases": [
-    "کیفیت پژوهان کارا (کیمکس)",
     "کیفیت پژوهان کارا",
-    "کیمکس",
-    "Keyfiyat Pajouhan Kara (Kmax)",
-    "Keyfiyat Pajouhan Kara",
-    "Kmax"
+    "Keyfiyat Pajouhan Kara"
    ]
   },
   {
@@ -1024,12 +914,8 @@
    "name_fa": "ایفا فراز آوینا (آویکو)",
    "name_en": "Efa Faraz Avina (Avico)",
    "aliases": [
-    "ایفا فراز آوینا (آویکو)",
     "ایفا فراز آوینا",
-    "آویکو",
-    "Efa Faraz Avina (Avico)",
-    "Efa Faraz Avina",
-    "Avico"
+    "Efa Faraz Avina"
    ]
   },
   {
@@ -1037,8 +923,7 @@
    "name_fa": "رمزآسا",
    "name_en": "Ramsasa",
    "aliases": [
-    "رمزآسا",
-    "Ramsasa"
+    "شرکت رمزآسا"
    ]
   },
   {
@@ -1055,12 +940,8 @@
    "name_fa": "سامانه جراحی هوشمند پارسه (پارسیس)",
    "name_en": "Samane Jarrahi Hushmand Parseh (Parsiss)",
    "aliases": [
-    "سامانه جراحی هوشمند پارسه (پارسیس)",
     "سامانه جراحی هوشمند پارسه",
-    "پارسیس",
-    "Samane Jarrahi Hushmand Parseh (Parsiss)",
-    "Samane Jarrahi Hushmand Parseh",
-    "Parsiss"
+    "Samane Jarrahi Hushmand Parseh"
    ]
   },
   {
@@ -1079,7 +960,8 @@
    "name_en": "Ara Sanat Teb Asia",
    "aliases": [
     "آرا صنعت طب آسیا",
-    "Ara Sanat Teb Asia"
+    "Ara Sanat Teb Asia",
+    "تولیدی آرا صنعت طب آسیا"
    ]
   },
   {
@@ -1096,9 +978,7 @@
    "name_fa": "بنیان مکاترونیک ایرانیان (پیکس‌دنت)",
    "name_en": "Bonyan Mechatronics Iranian (BMI / Pixdent)",
    "aliases": [
-    "بنیان مکاترونیک ایرانیان (پیکس‌دنت)",
     "بنیان مکاترونیک ایرانیان",
-    "پیکس‌دنت",
     "Bonyan Mechatronics Iranian (BMI / Pixdent)",
     "Bonyan Mechatronics Iranian",
     "BMI / Pixdent"
@@ -1109,7 +989,7 @@
    "name_fa": "سازگر",
    "name_en": "Sazgar Medical",
    "aliases": [
-    "سازگر",
+    "شرکت سازگر",
     "Sazgar Medical"
    ]
   },
@@ -1137,12 +1017,8 @@
    "name_fa": "طلوع صدرنشینان پارس (توساپ)",
    "name_en": "Toloo Sadrneshinan Pars (TOSAP)",
    "aliases": [
-    "طلوع صدرنشینان پارس (توساپ)",
     "طلوع صدرنشینان پارس",
-    "توساپ",
-    "Toloo Sadrneshinan Pars (TOSAP)",
-    "Toloo Sadrneshinan Pars",
-    "TOSAP"
+    "Toloo Sadrneshinan Pars"
    ]
   },
   {
@@ -1150,13 +1026,10 @@
    "name_fa": "مهندسی فناور پویا سپاهان (فاپسکو)",
    "name_en": "Fanavar Pouya Sepahan (FAPSCO)",
    "aliases": [
-    "مهندسی فناور پویا سپاهان (فاپسکو)",
     "مهندسی فناور پویا سپاهان",
-    "فاپسکو",
     "فناور پویا سپاهان",
-    "Fanavar Pouya Sepahan (FAPSCO)",
     "Fanavar Pouya Sepahan",
-    "FAPSCO"
+    "مهندسی فن آور پویا سپاهان"
    ]
   },
   {
@@ -1174,7 +1047,8 @@
    "name_en": "Persian Arsa",
    "aliases": [
     "پرشین ارسا",
-    "Persian Arsa"
+    "Persian Arsa",
+    "بازرگانی پرشین ارسا"
    ]
   },
   {
@@ -1182,10 +1056,9 @@
    "name_fa": "پل ایده‌آل پارس (PIP)",
    "name_en": "Pol Ideal Pars (PIP)",
    "aliases": [
-    "پل ایده‌آل پارس (PIP)",
     "پل ایده‌آل پارس",
-    "Pol Ideal Pars (PIP)",
-    "Pol Ideal Pars"
+    "Pol Ideal Pars",
+    "پل ایده آل پارس"
    ]
   },
   {
@@ -1214,9 +1087,7 @@
    "name_fa": "ابزار طب پویا (ATP)",
    "name_en": "Abzar Teb Pouya (ATP)",
    "aliases": [
-    "ابزار طب پویا (ATP)",
     "ابزار طب پویا",
-    "Abzar Teb Pouya (ATP)",
     "Abzar Teb Pouya"
    ]
   },
@@ -1235,7 +1106,8 @@
    "name_en": "Tahertaj Madar International",
    "aliases": [
     "بین‌المللی طاهرتاج مادر",
-    "Tahertaj Madar International"
+    "Tahertaj Madar International",
+    "بین المللی طاهر تاج مادر"
    ]
   },
   {
@@ -1253,7 +1125,6 @@
    "name_en": "Shetabgaran Fanavari Golestan (SFG)",
    "aliases": [
     "شتابگران فناوری گلستان",
-    "Shetabgaran Fanavari Golestan (SFG)",
     "Shetabgaran Fanavari Golestan"
    ]
   },
@@ -1264,10 +1135,8 @@
    "aliases": [
     "صنایع پزشکی و بازرگانی مددبخش",
     "و بازرگانی مددبخش",
-    "پزشکی و بازرگانی مددبخش",
-    "Madad Bakhsh Medical Industries (MBCO)",
     "Madad Bakhsh Medical Industries",
-    "MBCO"
+    "صنایع پزشکی و بازرگانی مدد بخش"
    ]
   },
   {
@@ -1285,7 +1154,8 @@
    "name_en": "Pedram Darman Hayat Gostar Shiraz",
    "aliases": [
     "پدرام درمان حیات‌گستر شیراز",
-    "Pedram Darman Hayat Gostar Shiraz"
+    "Pedram Darman Hayat Gostar Shiraz",
+    "پدرام درمان حیات گستر شیراز"
    ]
   },
   {
@@ -1353,9 +1223,7 @@
    "name_en": "Nasir Bio-Processing (Zistel)",
    "aliases": [
     "زیست پردازش نصیر",
-    "Nasir Bio-Processing (Zistel)",
-    "Nasir Bio-Processing",
-    "Zistel"
+    "Nasir Bio-Processing"
    ]
   },
   {
@@ -1420,9 +1288,7 @@
    "name_en": "Media Kavosh (Medika)",
    "aliases": [
     "مدیا کاوش",
-    "Media Kavosh (Medika)",
-    "Media Kavosh",
-    "Medika"
+    "Media Kavosh"
    ]
   },
   {
@@ -1458,9 +1324,7 @@
    "name_en": "Sana Shafa Bakhsh Raspina (Ortanes)",
    "aliases": [
     "سانا شفا بخش راسپینا",
-    "Sana Shafa Bakhsh Raspina (Ortanes)",
-    "Sana Shafa Bakhsh Raspina",
-    "Ortanes"
+    "Sana Shafa Bakhsh Raspina"
    ]
   },
   {
@@ -1478,7 +1342,8 @@
    "name_en": "Tarah Tajhiz Pooyesh Mana",
    "aliases": [
     "طراح تجهیز پویش مانا",
-    "Tarah Tajhiz Pooyesh Mana"
+    "Tarah Tajhiz Pooyesh Mana",
+    "مهندسی طراح تجهیز پویش مانا"
    ]
   },
   {
@@ -1487,9 +1352,7 @@
    "name_en": "Moj Pardaz Tasvir (MPTC)",
    "aliases": [
     "موج پرداز تصویر",
-    "Moj Pardaz Tasvir (MPTC)",
-    "Moj Pardaz Tasvir",
-    "MPTC"
+    "Moj Pardaz Tasvir"
    ]
   },
   {
@@ -1497,8 +1360,7 @@
    "name_fa": "پارمدیک",
    "name_en": "Parmedic",
    "aliases": [
-    "پارمدیک",
-    "Parmedic"
+    "شرکت پارمدیک"
    ]
   },
   {
@@ -1506,7 +1368,7 @@
    "name_fa": "پیاوار",
    "name_en": "Piyavar Group",
    "aliases": [
-    "پیاوار",
+    "شرکت پیاوار",
     "Piyavar Group"
    ]
   },
@@ -1525,9 +1387,7 @@
    "name_en": "Arman Tajhiz Medisa (Aramed)",
    "aliases": [
     "آرمان تجهیز مدیسا",
-    "Arman Tajhiz Medisa (Aramed)",
-    "Arman Tajhiz Medisa",
-    "Aramed"
+    "Arman Tajhiz Medisa"
    ]
   },
   {
@@ -1556,7 +1416,8 @@
     "آریا تجهیز ابن سینا",
     "Aria Tajhiz Ebne Sina (KMT Group)",
     "Aria Tajhiz Ebne Sina",
-    "KMT Group"
+    "KMT Group",
+    "بازرگانی خسرو مدیسا طب"
    ]
   },
   {
@@ -1583,8 +1444,7 @@
    "name_fa": "زیفن",
    "name_en": "Zifen",
    "aliases": [
-    "زیفن",
-    "Zifen"
+    "شرکت زیفن"
    ]
   },
   {
@@ -1699,7 +1559,6 @@
    "name_en": "Nano Sakhtar Kanaan (KNS)",
    "aliases": [
     "نانو ساختار کنعان",
-    "Nano Sakhtar Kanaan (KNS)",
     "Nano Sakhtar Kanaan"
    ]
   },
@@ -1717,7 +1576,7 @@
    "name_fa": "هوایار",
    "name_en": "Havayar Industrial Group",
    "aliases": [
-    "هوایار",
+    "شرکت هوایار",
     "Havayar Industrial Group"
    ]
   },
@@ -1727,9 +1586,7 @@
    "name_en": "Vira Fan Gostar Bartar Adak (Virafba)",
    "aliases": [
     "ویرا فن گستر برتر آداک",
-    "Vira Fan Gostar Bartar Adak (Virafba)",
-    "Vira Fan Gostar Bartar Adak",
-    "Virafba"
+    "Vira Fan Gostar Bartar Adak"
    ]
   },
   {
@@ -1774,7 +1631,8 @@
    "name_en": "Chalian Teb Medical Equipment",
    "aliases": [
     "چالیان طب",
-    "Chalian Teb Medical Equipment"
+    "Chalian Teb Medical Equipment",
+    "شرکت چالیان طب"
    ]
   },
   {
@@ -1819,7 +1677,8 @@
    "name_en": "Imen Teb Pooya Hakim",
    "aliases": [
     "ایمن طب پویا حکیم",
-    "Imen Teb Pooya Hakim"
+    "Imen Teb Pooya Hakim",
+    "ایمن طب پویاحکیم"
    ]
   },
   {
@@ -1828,7 +1687,8 @@
    "name_en": "Safa Teb Bandage & Gauze",
    "aliases": [
     "باند و گاز صفا طب",
-    "Safa Teb Bandage & Gauze"
+    "Safa Teb Bandage & Gauze",
+    "تولیدی باند و گاز صفا طب"
    ]
   },
   {
@@ -1963,7 +1823,6 @@
    "name_en": "Darya Teb Andishan (DTA)",
    "aliases": [
     "دریای طب اندیشان",
-    "Darya Teb Andishan (DTA)",
     "Darya Teb Andishan"
    ]
   },
@@ -2012,7 +1871,6 @@
    "aliases": [
     "صنایع پزشکی ایران تولید پالش گستر",
     "ایران تولید پالش گستر",
-    "پزشکی ایران تولید پالش گستر",
     "Iran Tolid Palesh Gostar"
    ]
   },
@@ -2022,9 +1880,7 @@
    "name_en": "Faraz Gostar Farham (Ador)",
    "aliases": [
     "فراز گستر فرهام",
-    "Faraz Gostar Farham (Ador)",
-    "Faraz Gostar Farham",
-    "Ador"
+    "Faraz Gostar Farham"
    ]
   },
   {
@@ -2033,7 +1889,8 @@
    "name_en": "Fan Azarakhsh",
    "aliases": [
     "فن آذرخش",
-    "Fan Azarakhsh"
+    "Fan Azarakhsh",
+    "فن اذرخش"
    ]
   },
   {
@@ -2042,7 +1899,8 @@
    "name_en": "Navid Asayesh Parsian",
    "aliases": [
     "نوید آسایش پارسیان",
-    "Navid Asayesh Parsian"
+    "Navid Asayesh Parsian",
+    "نویداسایش پارسیان"
    ]
   },
   {
@@ -2051,7 +1909,6 @@
    "name_en": "Vala Darman Amir Kabir (VDA)",
    "aliases": [
     "والا درمان امیر کبیر",
-    "Vala Darman Amir Kabir (VDA)",
     "Vala Darman Amir Kabir"
    ]
   },
@@ -2090,9 +1947,7 @@
    "name_en": "Azin Teb Salamat Razi (Medazinco)",
    "aliases": [
     "آذین طب سلامت رازی",
-    "Azin Teb Salamat Razi (Medazinco)",
-    "Azin Teb Salamat Razi",
-    "Medazinco"
+    "Azin Teb Salamat Razi"
    ]
   },
   {
@@ -2110,9 +1965,7 @@
    "name_en": "Iranian Hamgam Mehr (MEHA)",
    "aliases": [
     "ایرانیان همگام مهر",
-    "Iranian Hamgam Mehr (MEHA)",
-    "Iranian Hamgam Mehr",
-    "MEHA"
+    "Iranian Hamgam Mehr"
    ]
   },
   {
@@ -2130,7 +1983,6 @@
    "name_en": "Danesh Teb Emrooz (DTA)",
    "aliases": [
     "دانش طب امروز",
-    "Danesh Teb Emrooz (DTA)",
     "Danesh Teb Emrooz"
    ]
   },
@@ -2140,9 +1992,7 @@
    "name_en": "Shams Azma Pishro Teb (SAPT)",
    "aliases": [
     "شمس آزما پیشرو طب",
-    "Shams Azma Pishro Teb (SAPT)",
-    "Shams Azma Pishro Teb",
-    "SAPT"
+    "Shams Azma Pishro Teb"
    ]
   },
   {
@@ -2151,9 +2001,7 @@
    "name_en": "Tarahan Ehsas Nik Fanavari (Nikted)",
    "aliases": [
     "طراحان احساس نیک فناوری",
-    "Tarahan Ehsas Nik Fanavari (Nikted)",
-    "Tarahan Ehsas Nik Fanavari",
-    "Nikted"
+    "Tarahan Ehsas Nik Fanavari"
    ]
   },
   {
@@ -2170,12 +2018,8 @@
    "name_fa": "مایا اسلیم آریا (مداریا)",
    "name_en": "Maya Slim Aria (Medaria)",
    "aliases": [
-    "مایا اسلیم آریا (مداریا)",
     "مایا اسلیم آریا",
-    "مداریا",
-    "Maya Slim Aria (Medaria)",
-    "Maya Slim Aria",
-    "Medaria"
+    "Maya Slim Aria"
    ]
   },
   {
@@ -2185,7 +2029,6 @@
    "aliases": [
     "مهندسی پارس ایده آل سیستم ایرانیان",
     "پارس ایده آل سیستم ایرانیان",
-    "Pars Ideal System Iranian (PIS)",
     "Pars Ideal System Iranian"
    ]
   },
@@ -2195,9 +2038,7 @@
    "name_en": "Parnian Gostar Parto Sanj (PGPS)",
    "aliases": [
     "پرنیان گستر پرتو سنج",
-    "Parnian Gostar Parto Sanj (PGPS)",
-    "Parnian Gostar Parto Sanj",
-    "PGPS"
+    "Parnian Gostar Parto Sanj"
    ]
   },
   {
@@ -2299,10 +2140,7 @@
    "name_fa": "بهداد",
    "name_en": "Behdad (Labtron)",
    "aliases": [
-    "بهداد",
-    "Behdad (Labtron)",
-    "Behdad",
-    "Labtron"
+    "شرکت بهداد"
    ]
   },
   {
@@ -2383,9 +2221,7 @@
    "name_en": "Rojin Hamd Aria (ROHA)",
    "aliases": [
     "روژین حمد آریا",
-    "Rojin Hamd Aria (ROHA)",
-    "Rojin Hamd Aria",
-    "ROHA"
+    "Rojin Hamd Aria"
    ]
   },
   {
@@ -2422,7 +2258,6 @@
    "aliases": [
     "صنایع دندانپزشکی ایران",
     "دندانپزشکی ایران",
-    "Iran Dental Industries (IDI)",
     "Iran Dental Industries"
    ]
   },
@@ -2450,7 +2285,8 @@
    "name_en": "Tebi Madaran",
    "aliases": [
     "طبی مادران",
-    "Tebi Madaran"
+    "Tebi Madaran",
+    "تولیدی طبی مادران"
    ]
   },
   {
@@ -2477,7 +2313,8 @@
    "name_en": "Faraz Mehr Isfahan",
    "aliases": [
     "فراز مهر اصفهان",
-    "Faraz Mehr Isfahan"
+    "Faraz Mehr Isfahan",
+    "تولیدی صنعتی فراز مهر اصفهان"
    ]
   },
   {
@@ -2512,8 +2349,7 @@
    "name_fa": "هپاسکو",
    "name_en": "Hepasco",
    "aliases": [
-    "هپاسکو",
-    "Hepasco"
+    "شرکت هپاسکو"
    ]
   },
   {
@@ -2558,7 +2394,6 @@
    "name_en": "Pishgaman Rah Teb (PRT)",
    "aliases": [
     "پیشگامان راه طب",
-    "Pishgaman Rah Teb (PRT)",
     "Pishgaman Rah Teb"
    ]
   },
@@ -2632,7 +2467,8 @@
    "name_en": "Rad Teb",
    "aliases": [
     "راد طب",
-    "Rad Teb"
+    "Rad Teb",
+    "مهندسی پزشکی توسن تجهیز"
    ]
   },
   {
@@ -2682,8 +2518,6 @@
    "name_en": "Sanaye Pezeshki Pharmed",
    "aliases": [
     "صنایع پزشکی فارمد",
-    "فارمد",
-    "پزشکی فارمد",
     "Sanaye Pezeshki Pharmed"
    ]
   },
@@ -2711,7 +2545,6 @@
    "name_en": "Mobtakeran Salamat Fakher (MSF)",
    "aliases": [
     "مبتکران سلامت فاخر",
-    "Mobtakeran Salamat Fakher (MSF)",
     "Mobtakeran Salamat Fakher"
    ]
   },
@@ -2731,6 +2564,389 @@
    "aliases": [
     "نانو فناوران نارین طب",
     "Nano Fanavaran Narin Teb"
+   ]
+  },
+  {
+   "slug": "yazd-teb-pishgaman",
+   "name_fa": "پیشگامان صنعت پزشکی یزد طب",
+   "name_en": "Pishgaman Sanat Pezeshki Yazd Teb",
+   "aliases": [
+    "پیشگامان صنعت پزشکی یزد طب",
+    "Pishgaman Sanat Pezeshki Yazd Teb"
+   ]
+  },
+  {
+   "slug": "varesan-rah-melal",
+   "name_fa": "وارثان راه ملل",
+   "name_en": "Varesan Rah Melal",
+   "aliases": [
+    "وارثان راه ملل",
+    "Varesan Rah Melal"
+   ]
+  },
+  {
+   "slug": "hursun-saman-pars",
+   "name_fa": "هورسان سامان پارس",
+   "name_en": "Hursun Saman Pars",
+   "aliases": [
+    "هورسان سامان پارس",
+    "Hursun Saman Pars"
+   ]
+  },
+  {
+   "slug": "yakh-zhelei-fartak",
+   "name_fa": "یخ ژله ای فرتاک",
+   "name_en": "Fartak Gel Ice",
+   "aliases": [
+    "یخ ژله ای فرتاک",
+    "Fartak Gel Ice"
+   ]
+  },
+  {
+   "slug": "jahan-tajhizat-shafa",
+   "name_fa": "جهان تجهیزات شفا",
+   "name_en": "Jahan Tajhizat Shafa",
+   "aliases": [
+    "جهان تجهیزات شفا",
+    "Jahan Tajhizat Shafa"
+   ]
+  },
+  {
+   "slug": "jahan-teb-tabesh",
+   "name_fa": "جهان طب تابش",
+   "name_en": "Jahan Teb Tabesh",
+   "aliases": [
+    "جهان طب تابش",
+    "Jahan Teb Tabesh"
+   ]
+  },
+  {
+   "slug": "ariana-tashkhis-abzar",
+   "name_fa": "آریانا تشخیص ابزار",
+   "name_en": "Ariana Tashkhis Abzar",
+   "aliases": [
+    "آریانا تشخیص ابزار",
+    "Ariana Tashkhis Abzar"
+   ]
+  },
+  {
+   "slug": "abzar-salamat-iranian",
+   "name_fa": "ابزار سلامت ایرانیان",
+   "name_en": "Abzar Salamat Iranian",
+   "aliases": [
+    "ابزار سلامت ایرانیان",
+    "Abzar Salamat Iranian"
+   ]
+  },
+  {
+   "slug": "ehya-nozad-gharn",
+   "name_fa": "احیا نوزاد قرن",
+   "name_en": "Ehya Nozad Gharn",
+   "aliases": [
+    "احیا نوزاد قرن",
+    "Ehya Nozad Gharn"
+   ]
+  },
+  {
+   "slug": "ostoureh-tajhiz-darman",
+   "name_fa": "اسطوره تجهیز درمان",
+   "name_en": "Ostoureh Tajhiz Darman",
+   "aliases": [
+    "اسطوره تجهیز درمان",
+    "Ostoureh Tajhiz Darman"
+   ]
+  },
+  {
+   "slug": "atlasin",
+   "name_fa": "اطلسین",
+   "name_en": "Atlasin Co.",
+   "aliases": [
+    "شرکت اطلسین",
+    "Atlasin Co."
+   ]
+  },
+  {
+   "slug": "ohad-med",
+   "name_fa": "اوحد",
+   "name_en": "Ohad Medical",
+   "aliases": [
+    "شرکت اوحد",
+    "Ohad Medical"
+   ]
+  },
+  {
+   "slug": "ideh-salamat-danesh",
+   "name_fa": "ایده سلامت دانش",
+   "name_en": "Ideh Salamat Danesh",
+   "aliases": [
+    "ایده سلامت دانش",
+    "Ideh Salamat Danesh"
+   ]
+  },
+  {
+   "slug": "parsian-imen-kimia",
+   "name_fa": "پارسیان ایمن کیمیا",
+   "name_en": "Parsian Imen Kimia (Biosafe)",
+   "aliases": [
+    "پارسیان ایمن کیمیا",
+    "Parsian Imen Kimia"
+   ]
+  },
+  {
+   "slug": "pasargad-teb-irsa",
+   "name_fa": "پاسارگاد طب ایرسا",
+   "name_en": "Pasargad Teb Irsa",
+   "aliases": [
+    "پاسارگاد طب ایرسا",
+    "Pasargad Teb Irsa"
+   ]
+  },
+  {
+   "slug": "pishro-salamat-azin",
+   "name_fa": "پیشرو سلامت آذین",
+   "name_en": "Pishro Salamat Azin",
+   "aliases": [
+    "پیشرو سلامت آذین",
+    "Pishro Salamat Azin"
+   ]
+  },
+  {
+   "slug": "tabesh-anvar-azarbaijan",
+   "name_fa": "تابش انوار آذربایجان",
+   "name_en": "Tabesh Anvar Azarbaijan",
+   "aliases": [
+    "تابش انوار آذربایجان",
+    "Tabesh Anvar Azarbaijan"
+   ]
+  },
+  {
+   "slug": "parsian-teb-behzad",
+   "name_fa": "تجهیزات پزشکی پارسیان طب بهزاد",
+   "name_en": "Parsian Teb Behzad",
+   "aliases": [
+    "تجهیزات پزشکی پارسیان طب بهزاد",
+    "پارسیان طب بهزاد",
+    "Parsian Teb Behzad"
+   ]
+  },
+  {
+   "slug": "tahsin-tarh-sana",
+   "name_fa": "تحسین طرح سانا",
+   "name_en": "Tahsin Tarh Sana",
+   "aliases": [
+    "تحسین طرح سانا",
+    "Tahsin Tarh Sana"
+   ]
+  },
+  {
+   "slug": "sama-teb-pakan",
+   "name_fa": "تولیدی بازرگانی سماطب پاکان",
+   "name_en": "Sama Teb Pakan",
+   "aliases": [
+    "تولیدی بازرگانی سماطب پاکان",
+    "سماطب پاکان",
+    "Sama Teb Pakan"
+   ]
+  },
+  {
+   "slug": "rad-teb-darman-alborz",
+   "name_fa": "راد طب درمان البرز",
+   "name_en": "Rad Teb Darman Alborz",
+   "aliases": [
+    "راد طب درمان البرز",
+    "Rad Teb Darman Alborz"
+   ]
+  },
+  {
+   "slug": "rayan-tajhiz-kara",
+   "name_fa": "رایان تجهیز کارا",
+   "name_en": "Rayan Tajhiz Kara",
+   "aliases": [
+    "رایان تجهیز کارا",
+    "Rayan Tajhiz Kara"
+   ]
+  },
+  {
+   "slug": "saman-asa",
+   "name_fa": "سمن آسا",
+   "name_en": "Saman Asa",
+   "aliases": [
+    "سمن آسا",
+    "Saman Asa"
+   ]
+  },
+  {
+   "slug": "jahan-pardazesh-daru",
+   "name_fa": "صنایع شیمیایی جهان پردازش دارو",
+   "name_en": "Jahan Pardazesh Daru",
+   "aliases": [
+    "صنایع شیمیایی جهان پردازش دارو",
+    "شیمیایی جهان پردازش دارو",
+    "Jahan Pardazesh Daru",
+    "صنایع شیمیائی جهان پردازش دارو"
+   ]
+  },
+  {
+   "slug": "teb-gostar-sadra",
+   "name_fa": "طب گستر صدرا",
+   "name_en": "Teb Gostar Sadra",
+   "aliases": [
+    "طب گستر صدرا",
+    "Teb Gostar Sadra"
+   ]
+  },
+  {
+   "slug": "anhuma-arsam",
+   "name_fa": "فراهوش الکترومکانیک آرسام",
+   "name_en": "Farahoosh Electromechanic Arsam (Anhuma)",
+   "aliases": [
+    "فراهوش الکترومکانیک آرسام",
+    "Farahoosh Electromechanic Arsam"
+   ]
+  },
+  {
+   "slug": "gamat-tarmim-kala",
+   "name_fa": "قامت ترمیم کالا",
+   "name_en": "Gamat Tarmim Kala",
+   "aliases": [
+    "قامت ترمیم کالا",
+    "Gamat Tarmim Kala"
+   ]
+  },
+  {
+   "slug": "mobin-sanat-fater-maham",
+   "name_fa": "مبین صنعت فاطر مهام",
+   "name_en": "Mobin Sanat Fater Maham (EZmobil)",
+   "aliases": [
+    "مبین صنعت فاطر مهام",
+    "Mobin Sanat Fater Maham"
+   ]
+  },
+  {
+   "slug": "mehrpouyan-behdasht",
+   "name_fa": "مهرپویان بهداشت",
+   "name_en": "Mehrpouyan Behdasht",
+   "aliases": [
+    "مهرپویان بهداشت",
+    "Mehrpouyan Behdasht"
+   ]
+  },
+  {
+   "slug": "arman-tandorost",
+   "name_fa": "آرمان تندرست",
+   "name_en": "Arman Tandorost",
+   "aliases": [
+    "آرمان تندرست",
+    "Arman Tandorost"
+   ]
+  },
+  {
+   "slug": "asal-laser-sakht",
+   "name_fa": "آسال لیزر ساخت",
+   "name_en": "Asal Laser Sakht",
+   "aliases": [
+    "آسال لیزر ساخت",
+    "Asal Laser Sakht"
+   ]
+  },
+  {
+   "slug": "ebtekar-bavand-sarmad",
+   "name_fa": "ابتکار باوند سرمد",
+   "name_en": "Ebtekar Bavand Sarmad",
+   "aliases": [
+    "ابتکار باوند سرمد",
+    "Ebtekar Bavand Sarmad"
+   ]
+  },
+  {
+   "slug": "atlas-bone-teb",
+   "name_fa": "ابزار پزشکی اطلس بن طب",
+   "name_en": "Atlas Bone Teb",
+   "aliases": [
+    "ابزار پزشکی اطلس بن طب",
+    "Atlas Bone Teb"
+   ]
+  },
+  {
+   "slug": "exir-saze-razi",
+   "name_fa": "اکسیر سازه رازی",
+   "name_en": "Exir Saze Razi",
+   "aliases": [
+    "اکسیر سازه رازی",
+    "Exir Saze Razi"
+   ]
+  },
+  {
+   "slug": "ideal-tashkhis-atieh",
+   "name_fa": "ایده آل تشخیص آتیه",
+   "name_en": "Ideal Tashkhis Atieh",
+   "aliases": [
+    "ایده آل تشخیص آتیه",
+    "Ideal Tashkhis Atieh"
+   ]
+  },
+  {
+   "slug": "bayerpaul-fanavar",
+   "name_fa": "بایر پل فناور",
+   "name_en": "BayerPaul Fanavar",
+   "aliases": [
+    "بایر پل فناور",
+    "BayerPaul Fanavar"
+   ]
+  },
+  {
+   "slug": "behin-teb-yar-caspian",
+   "name_fa": "بهین طب یار کاسپین",
+   "name_en": "Behin Teb Yar Caspian (BehinMed)",
+   "aliases": [
+    "بهین طب یار کاسپین",
+    "Behin Teb Yar Caspian"
+   ]
+  },
+  {
+   "slug": "parsian-teb-pajouhesh",
+   "name_fa": "پارسیان طب پژوهش",
+   "name_en": "Parsian Medical",
+   "aliases": [
+    "پارسیان طب پژوهش",
+    "Parsian Medical"
+   ]
+  },
+  {
+   "slug": "pouya-gostaran-hayyan",
+   "name_fa": "پویا گستران حیان",
+   "name_en": "Pouya Gostaran Hayyan",
+   "aliases": [
+    "پویا گستران حیان",
+    "Pouya Gostaran Hayyan"
+   ]
+  },
+  {
+   "slug": "pishrafteh-lab-doostan",
+   "name_fa": "تجهیزات آزمایشگاهی پیشرفته دوستان",
+   "name_en": "Pishrafteh Laboratory Instruments",
+   "aliases": [
+    "تجهیزات آزمایشگاهی پیشرفته دوستان",
+    "Pishrafteh Laboratory Instruments"
+   ]
+  },
+  {
+   "slug": "jahan-teb-khorram",
+   "name_fa": "تعاونی جهان طب خرم",
+   "name_en": "Jahan Teb Khorram Cooperative",
+   "aliases": [
+    "تعاونی جهان طب خرم",
+    "Jahan Teb Khorram Cooperative"
+   ]
+  },
+  {
+   "slug": "tosan-tajhiz",
+   "name_fa": "توسن تجهیز",
+   "name_en": "Tosan Tajhiz",
+   "aliases": [
+    "توسن تجهیز",
+    "Tosan Tajhiz",
+    "مهندسی پزشکی توسن تجهیز"
    ]
   }
  ]
