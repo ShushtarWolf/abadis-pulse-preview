@@ -1112,6 +1112,202 @@
     "سازگر",
     "Sazgar Medical"
    ]
+  },
+  {
+   "slug": "borna-teb-isatis",
+   "name_fa": "برنا طب ایساتیس",
+   "name_en": "Borna Teb Isatis",
+   "aliases": [
+    "برنا طب ایساتیس",
+    "Borna Teb Isatis"
+   ]
+  },
+  {
+   "slug": "pooyan-teb-hegmataneh",
+   "name_fa": "صنایع پویان طب هگمتانه",
+   "name_en": "Pooyan Teb Hegmataneh Industries",
+   "aliases": [
+    "صنایع پویان طب هگمتانه",
+    "پویان طب هگمتانه",
+    "Pooyan Teb Hegmataneh Industries"
+   ]
+  },
+  {
+   "slug": "toloo-sadrneshinan-pars",
+   "name_fa": "طلوع صدرنشینان پارس (توساپ)",
+   "name_en": "Toloo Sadrneshinan Pars (TOSAP)",
+   "aliases": [
+    "طلوع صدرنشینان پارس (توساپ)",
+    "طلوع صدرنشینان پارس",
+    "توساپ",
+    "Toloo Sadrneshinan Pars (TOSAP)",
+    "Toloo Sadrneshinan Pars",
+    "TOSAP"
+   ]
+  },
+  {
+   "slug": "fanavar-pouya-sepahan",
+   "name_fa": "مهندسی فناور پویا سپاهان (فاپسکو)",
+   "name_en": "Fanavar Pouya Sepahan (FAPSCO)",
+   "aliases": [
+    "مهندسی فناور پویا سپاهان (فاپسکو)",
+    "مهندسی فناور پویا سپاهان",
+    "فاپسکو",
+    "فناور پویا سپاهان",
+    "Fanavar Pouya Sepahan (FAPSCO)",
+    "Fanavar Pouya Sepahan",
+    "FAPSCO"
+   ]
+  },
+  {
+   "slug": "mehran-teb-shiraz",
+   "name_fa": "مهران طب شیراز",
+   "name_en": "Mehran Teb Shiraz",
+   "aliases": [
+    "مهران طب شیراز",
+    "Mehran Teb Shiraz"
+   ]
+  },
+  {
+   "slug": "persian-arsa",
+   "name_fa": "پرشین ارسا",
+   "name_en": "Persian Arsa",
+   "aliases": [
+    "پرشین ارسا",
+    "Persian Arsa"
+   ]
+  },
+  {
+   "slug": "pol-ideal-pars",
+   "name_fa": "پل ایده‌آل پارس (PIP)",
+   "name_en": "Pol Ideal Pars (PIP)",
+   "aliases": [
+    "پل ایده‌آل پارس (PIP)",
+    "پل ایده‌آل پارس",
+    "Pol Ideal Pars (PIP)",
+    "Pol Ideal Pars"
+   ]
+  },
+  {
+   "slug": "kamyab-naroon",
+   "name_fa": "کامیاب نارون",
+   "name_en": "Kamyab Naroon",
+   "aliases": [
+    "کامیاب نارون",
+    "Kamyab Naroon"
+   ]
+  },
+  {
+   "slug": "kousha-fan-pars",
+   "name_fa": "تولیدی مهندسی کوشا فن پارس",
+   "name_en": "Kousha Fan Pars (KFP Dental)",
+   "aliases": [
+    "تولیدی مهندسی کوشا فن پارس",
+    "مهندسی کوشا فن پارس",
+    "Kousha Fan Pars (KFP Dental)",
+    "Kousha Fan Pars",
+    "KFP Dental"
+   ]
+  },
+  {
+   "slug": "abzar-teb-pouya",
+   "name_fa": "ابزار طب پویا (ATP)",
+   "name_en": "Abzar Teb Pouya (ATP)",
+   "aliases": [
+    "ابزار طب پویا (ATP)",
+    "ابزار طب پویا",
+    "Abzar Teb Pouya (ATP)",
+    "Abzar Teb Pouya"
+   ]
+  },
+  {
+   "slug": "ideal-andishan-saadat",
+   "name_fa": "ایده‌آل اندیشان سعادت",
+   "name_en": "Ideal Andishan Saadat",
+   "aliases": [
+    "ایده‌آل اندیشان سعادت",
+    "Ideal Andishan Saadat"
+   ]
+  },
+  {
+   "slug": "tahertaj-madar",
+   "name_fa": "بین‌المللی طاهرتاج مادر",
+   "name_en": "Tahertaj Madar International",
+   "aliases": [
+    "بین‌المللی طاهرتاج مادر",
+    "Tahertaj Madar International"
+   ]
+  },
+  {
+   "slug": "tajhiz-teb-ghavami",
+   "name_fa": "تجهیز طب قوامی جراح",
+   "name_en": "Tajhiz Teb Ghavami Jarrah",
+   "aliases": [
+    "تجهیز طب قوامی جراح",
+    "Tajhiz Teb Ghavami Jarrah"
+   ]
+  },
+  {
+   "slug": "shetabgaran-golestan",
+   "name_fa": "شتابگران فناوری گلستان",
+   "name_en": "Shetabgaran Fanavari Golestan (SFG)",
+   "aliases": [
+    "شتابگران فناوری گلستان",
+    "Shetabgaran Fanavari Golestan (SFG)",
+    "Shetabgaran Fanavari Golestan"
+   ]
+  },
+  {
+   "slug": "madad-bakhsh",
+   "name_fa": "صنایع پزشکی و بازرگانی مددبخش",
+   "name_en": "Madad Bakhsh Medical Industries (MBCO)",
+   "aliases": [
+    "صنایع پزشکی و بازرگانی مددبخش",
+    "و بازرگانی مددبخش",
+    "پزشکی و بازرگانی مددبخش",
+    "Madad Bakhsh Medical Industries (MBCO)",
+    "Madad Bakhsh Medical Industries",
+    "MBCO"
+   ]
+  },
+  {
+   "slug": "farir-asa-teb",
+   "name_fa": "فریر آسا طب",
+   "name_en": "Farir Asa Teb",
+   "aliases": [
+    "فریر آسا طب",
+    "Farir Asa Teb"
+   ]
+  },
+  {
+   "slug": "pedram-darman-shiraz",
+   "name_fa": "پدرام درمان حیات‌گستر شیراز",
+   "name_en": "Pedram Darman Hayat Gostar Shiraz",
+   "aliases": [
+    "پدرام درمان حیات‌گستر شیراز",
+    "Pedram Darman Hayat Gostar Shiraz"
+   ]
+  },
+  {
+   "slug": "hiwad-medical",
+   "name_fa": "فناوران پزشکی هیواد علم و صنعت",
+   "name_en": "Hiwad Medical (Fanavaran Pezeshki Hiwad)",
+   "aliases": [
+    "فناوران پزشکی هیواد علم و صنعت",
+    "Hiwad Medical (Fanavaran Pezeshki Hiwad)",
+    "Hiwad Medical",
+    "Fanavaran Pezeshki Hiwad"
+   ]
+  },
+  {
+   "slug": "shangaraf-teb",
+   "name_fa": "مهندسی شنگرف طب",
+   "name_en": "Shangaraf Teb Engineering",
+   "aliases": [
+    "مهندسی شنگرف طب",
+    "شنگرف طب",
+    "Shangaraf Teb Engineering"
+   ]
   }
  ]
 }
