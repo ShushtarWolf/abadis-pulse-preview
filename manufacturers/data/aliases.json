@@ -901,6 +901,217 @@
     "و بازرگانی ملورین",
     "Melorin"
    ]
+  },
+  {
+   "slug": "niamsh",
+   "name_fa": "نو ایده اندیشان ماشین‌سازی حسینی (نیامش)",
+   "name_en": "No Ideh Andishan Machine Sazi Hosseini (NIAMSH)",
+   "aliases": [
+    "نو ایده اندیشان ماشین‌سازی حسینی (نیامش)",
+    "نو ایده اندیشان ماشین‌سازی حسینی",
+    "نیامش",
+    "No Ideh Andishan Machine Sazi Hosseini (NIAMSH)",
+    "No Ideh Andishan Machine Sazi Hosseini",
+    "NIAMSH"
+   ]
+  },
+  {
+   "slug": "pars-sinuhe-pad",
+   "name_fa": "پارس سینوهه پاد (PSP)",
+   "name_en": "Pars Sinuhe Pad (PSP)",
+   "aliases": [
+    "پارس سینوهه پاد (PSP)",
+    "پارس سینوهه پاد",
+    "Pars Sinuhe Pad (PSP)",
+    "Pars Sinuhe Pad"
+   ]
+  },
+  {
+   "slug": "asia-jarrah-pishro",
+   "name_fa": "آسیا جراح پیشرو",
+   "name_en": "Asia Jarrah Pishro",
+   "aliases": [
+    "آسیا جراح پیشرو",
+    "Asia Jarrah Pishro"
+   ]
+  },
+  {
+   "slug": "avan-noush-daru",
+   "name_fa": "آوان نوش دارو",
+   "name_en": "Avan Noush Daru",
+   "aliases": [
+    "آوان نوش دارو",
+    "Avan Noush Daru"
+   ]
+  },
+  {
+   "slug": "arshin-salamat-sepanta",
+   "name_fa": "ارشین سلامت سپنتا (بایوترن)",
+   "name_en": "Arshin Salamat Sepanta (Bioturn)",
+   "aliases": [
+    "ارشین سلامت سپنتا (بایوترن)",
+    "ارشین سلامت سپنتا",
+    "بایوترن",
+    "Arshin Salamat Sepanta (Bioturn)",
+    "Arshin Salamat Sepanta",
+    "Bioturn"
+   ]
+  },
+  {
+   "slug": "atlas-teb-amin",
+   "name_fa": "توسعه اطلس طب امین",
+   "name_en": "Toseeh Atlas Teb Amin",
+   "aliases": [
+    "توسعه اطلس طب امین",
+    "Toseeh Atlas Teb Amin"
+   ]
+  },
+  {
+   "slug": "mehr-teb-maku",
+   "name_fa": "مهر طب ماکو",
+   "name_en": "Mehr Teb Maku",
+   "aliases": [
+    "مهر طب ماکو",
+    "Mehr Teb Maku"
+   ]
+  },
+  {
+   "slug": "pooshesh-teb-mani",
+   "name_fa": "پوشش طب مانی",
+   "name_en": "Pooshesh Teb Mani",
+   "aliases": [
+    "پوشش طب مانی",
+    "Pooshesh Teb Mani"
+   ]
+  },
+  {
+   "slug": "pishgam-ideal-pikmed",
+   "name_fa": "پیشگام ایده‌آل خاورمیانه (پیک‌مد)",
+   "name_en": "Pishgam Ideal Khavarmianeh (PikMed)",
+   "aliases": [
+    "پیشگام ایده‌آل خاورمیانه (پیک‌مد)",
+    "پیشگام ایده‌آل خاورمیانه",
+    "پیک‌مد",
+    "Pishgam Ideal Khavarmianeh (PikMed)",
+    "Pishgam Ideal Khavarmianeh",
+    "PikMed"
+   ]
+  },
+  {
+   "slug": "keyfiyat-pajouhan-kara",
+   "name_fa": "کیفیت پژوهان کارا (کیمکس)",
+   "name_en": "Keyfiyat Pajouhan Kara (Kmax)",
+   "aliases": [
+    "کیفیت پژوهان کارا (کیمکس)",
+    "کیفیت پژوهان کارا",
+    "کیمکس",
+    "Keyfiyat Pajouhan Kara (Kmax)",
+    "Keyfiyat Pajouhan Kara",
+    "Kmax"
+   ]
+  },
+  {
+   "slug": "asal-salamat-aria",
+   "name_fa": "آسال سلامت آریا",
+   "name_en": "Asal Salamat Aria",
+   "aliases": [
+    "آسال سلامت آریا",
+    "Asal Salamat Aria"
+   ]
+  },
+  {
+   "slug": "efa-faraz-avina",
+   "name_fa": "ایفا فراز آوینا (آویکو)",
+   "name_en": "Efa Faraz Avina (Avico)",
+   "aliases": [
+    "ایفا فراز آوینا (آویکو)",
+    "ایفا فراز آوینا",
+    "آویکو",
+    "Efa Faraz Avina (Avico)",
+    "Efa Faraz Avina",
+    "Avico"
+   ]
+  },
+  {
+   "slug": "ramsasa",
+   "name_fa": "رمزآسا",
+   "name_en": "Ramsasa",
+   "aliases": [
+    "رمزآسا",
+    "Ramsasa"
+   ]
+  },
+  {
+   "slug": "sazgar-teb-andish",
+   "name_fa": "سازگار طب اندیش",
+   "name_en": "Sazgar Teb Andish",
+   "aliases": [
+    "سازگار طب اندیش",
+    "Sazgar Teb Andish"
+   ]
+  },
+  {
+   "slug": "parsiss",
+   "name_fa": "سامانه جراحی هوشمند پارسه (پارسیس)",
+   "name_en": "Samane Jarrahi Hushmand Parseh (Parsiss)",
+   "aliases": [
+    "سامانه جراحی هوشمند پارسه (پارسیس)",
+    "سامانه جراحی هوشمند پارسه",
+    "پارسیس",
+    "Samane Jarrahi Hushmand Parseh (Parsiss)",
+    "Samane Jarrahi Hushmand Parseh",
+    "Parsiss"
+   ]
+  },
+  {
+   "slug": "kavandish-system",
+   "name_fa": "مهندسی کاوندیش سیستم",
+   "name_en": "Kavandish System Engineering",
+   "aliases": [
+    "مهندسی کاوندیش سیستم",
+    "کاوندیش سیستم",
+    "Kavandish System Engineering"
+   ]
+  },
+  {
+   "slug": "ara-sanat-teb-asia",
+   "name_fa": "آرا صنعت طب آسیا",
+   "name_en": "Ara Sanat Teb Asia",
+   "aliases": [
+    "آرا صنعت طب آسیا",
+    "Ara Sanat Teb Asia"
+   ]
+  },
+  {
+   "slug": "atra-orthoped-urmia",
+   "name_fa": "آترا ارتوپد ارومیه",
+   "name_en": "Atra Orthoped Urmia",
+   "aliases": [
+    "آترا ارتوپد ارومیه",
+    "Atra Orthoped Urmia"
+   ]
+  },
+  {
+   "slug": "bonyan-mechatronics-bmi",
+   "name_fa": "بنیان مکاترونیک ایرانیان (پیکس‌دنت)",
+   "name_en": "Bonyan Mechatronics Iranian (BMI / Pixdent)",
+   "aliases": [
+    "بنیان مکاترونیک ایرانیان (پیکس‌دنت)",
+    "بنیان مکاترونیک ایرانیان",
+    "پیکس‌دنت",
+    "Bonyan Mechatronics Iranian (BMI / Pixdent)",
+    "Bonyan Mechatronics Iranian",
+    "BMI / Pixdent"
+   ]
+  },
+  {
+   "slug": "sazgar-med",
+   "name_fa": "سازگر",
+   "name_en": "Sazgar Medical",
+   "aliases": [
+    "سازگر",
+    "Sazgar Medical"
+   ]
   }
  ]
 }
