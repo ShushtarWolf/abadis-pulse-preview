@@ -476,6 +476,224 @@
     "توانافزا",
     "Tavan Afza"
    ]
+  },
+  {
+   "slug": "baspar-sanat-fakher",
+   "name_fa": "بسپار صنعت فاخر (حلما طب)",
+   "name_en": "Baspar Sanat Fakher (Helma Teb)",
+   "aliases": [
+    "بسپار صنعت فاخر (حلما طب)",
+    "بسپار صنعت فاخر",
+    "حلما طب",
+    "Baspar Sanat Fakher (Helma Teb)",
+    "Baspar Sanat Fakher",
+    "Helma Teb"
+   ]
+  },
+  {
+   "slug": "saba-tajhiz",
+   "name_fa": "صبا تجهیز ایرانیان",
+   "name_en": "Saba Tajhiz Iranian",
+   "aliases": [
+    "صبا تجهیز ایرانیان",
+    "Saba Tajhiz Iranian"
+   ]
+  },
+  {
+   "slug": "ava-pezeshk",
+   "name_fa": "آوا پزشک",
+   "name_en": "Ava Pezeshk",
+   "aliases": [
+    "آوا پزشک",
+    "Ava Pezeshk"
+   ]
+  },
+  {
+   "slug": "sepid-tan-parniyan",
+   "name_fa": "سپید تن پرنیان پویش (کیورد)",
+   "name_en": "Sepid Tan Parniyan Pouyesh (Cured Medical)",
+   "aliases": [
+    "سپید تن پرنیان پویش (کیورد)",
+    "سپید تن پرنیان پویش",
+    "کیورد",
+    "Sepid Tan Parniyan Pouyesh (Cured Medical)",
+    "Sepid Tan Parniyan Pouyesh",
+    "Cured Medical"
+   ]
+  },
+  {
+   "slug": "farsar-tejarat",
+   "name_fa": "مهندسی فرسار تجارت",
+   "name_en": "Farsar Tejarat Engineering",
+   "aliases": [
+    "مهندسی فرسار تجارت",
+    "فرسار تجارت",
+    "Farsar Tejarat Engineering"
+   ]
+  },
+  {
+   "slug": "teb-va-polymer",
+   "name_fa": "طب و پلیمر (مدیپل)",
+   "name_en": "Teb & Polymer (Medipol)",
+   "aliases": [
+    "طب و پلیمر (مدیپل)",
+    "طب و پلیمر",
+    "مدیپل",
+    "Teb & Polymer (Medipol)",
+    "Teb & Polymer",
+    "Medipol"
+   ]
+  },
+  {
+   "slug": "helal-teb",
+   "name_fa": "هلال طب",
+   "name_en": "Helal Teb",
+   "aliases": [
+    "هلال طب",
+    "Helal Teb"
+   ]
+  },
+  {
+   "slug": "behrad-rouyesh-royan",
+   "name_fa": "بهراد رویش رویان",
+   "name_en": "Behrad Rouyesh Royan",
+   "aliases": [
+    "بهراد رویش رویان",
+    "Behrad Rouyesh Royan"
+   ]
+  },
+  {
+   "slug": "darmangar",
+   "name_fa": "درمانگر",
+   "name_en": "Darmangar",
+   "aliases": [
+    "Darmangar"
+   ]
+  },
+  {
+   "slug": "takno-khavarmianeh",
+   "name_fa": "صنایع پزشکی تک نوع خاورمیانه",
+   "name_en": "Takno Khavarmianeh Medical Industries",
+   "aliases": [
+    "صنایع پزشکی تک نوع خاورمیانه",
+    "تک نوع خاورمیانه",
+    "پزشکی تک نوع خاورمیانه",
+    "Takno Khavarmianeh Medical Industries"
+   ]
+  },
+  {
+   "slug": "kamyab-teb-novin-sina",
+   "name_fa": "کامیاب طب نوین سینا (دیابان)",
+   "name_en": "Kamyab Teb Novin Sina (Diaban)",
+   "aliases": [
+    "کامیاب طب نوین سینا (دیابان)",
+    "کامیاب طب نوین سینا",
+    "دیابان",
+    "Kamyab Teb Novin Sina (Diaban)",
+    "Kamyab Teb Novin Sina",
+    "Diaban"
+   ]
+  },
+  {
+   "slug": "tsh-dental",
+   "name_fa": "توسعه صنعت هلال تهران",
+   "name_en": "Toseeh Sanat Helal Tehran (TSH Dental)",
+   "aliases": [
+    "توسعه صنعت هلال تهران",
+    "Toseeh Sanat Helal Tehran (TSH Dental)",
+    "Toseeh Sanat Helal Tehran",
+    "TSH Dental"
+   ]
+  },
+  {
+   "slug": "asr-sanat-atbeen",
+   "name_fa": "عصر صنعت آتبین",
+   "name_en": "Asr Sanat Atbeen",
+   "aliases": [
+    "عصر صنعت آتبین",
+    "Asr Sanat Atbeen"
+   ]
+  },
+  {
+   "slug": "salamat-yar-hakim",
+   "name_fa": "مهندسی سلامت یارحکیم (مسیح)",
+   "name_en": "Salamat Yar Hakim (Masstec Medical)",
+   "aliases": [
+    "مهندسی سلامت یارحکیم (مسیح)",
+    "مهندسی سلامت یارحکیم",
+    "مسیح",
+    "سلامت یارحکیم",
+    "Salamat Yar Hakim (Masstec Medical)",
+    "Salamat Yar Hakim",
+    "Masstec Medical"
+   ]
+  },
+  {
+   "slug": "asia-goldman",
+   "name_fa": "آسیا گلدمن",
+   "name_en": "Asia Goldman",
+   "aliases": [
+    "آسیا گلدمن",
+    "Asia Goldman"
+   ]
+  },
+  {
+   "slug": "athran-jarrah-shargh",
+   "name_fa": "اطهران جراح شرق",
+   "name_en": "Athran Jarrah Shargh (AJS Med)",
+   "aliases": [
+    "اطهران جراح شرق",
+    "Athran Jarrah Shargh (AJS Med)",
+    "Athran Jarrah Shargh",
+    "AJS Med"
+   ]
+  },
+  {
+   "slug": "elham-teb",
+   "name_fa": "الهام طب",
+   "name_en": "Elham Teb",
+   "aliases": [
+    "الهام طب",
+    "Elham Teb"
+   ]
+  },
+  {
+   "slug": "mad-medical-industries",
+   "name_fa": "توسعه صنایع پزشکی ماد",
+   "name_en": "Toseeh Sanaye Pezeshki Mad",
+   "aliases": [
+    "توسعه صنایع پزشکی ماد",
+    "Toseeh Sanaye Pezeshki Mad"
+   ]
+  },
+  {
+   "slug": "samin-teb-mehr",
+   "name_fa": "ثمین طب مهر",
+   "name_en": "Samin Teb Mehr",
+   "aliases": [
+    "ثمین طب مهر",
+    "Samin Teb Mehr"
+   ]
+  },
+  {
+   "slug": "dastkesh-harir-iran",
+   "name_fa": "دستکش حریر ایران",
+   "name_en": "Dastkesh Harir Iran (Harir Glove)",
+   "aliases": [
+    "دستکش حریر ایران",
+    "Dastkesh Harir Iran (Harir Glove)",
+    "Dastkesh Harir Iran",
+    "Harir Glove"
+   ]
+  },
+  {
+   "slug": "diba-teb-toos",
+   "name_fa": "دیبا طب توس",
+   "name_en": "Diba Teb Toos",
+   "aliases": [
+    "دیبا طب توس",
+    "Diba Teb Toos"
+   ]
   }
  ]
 }
