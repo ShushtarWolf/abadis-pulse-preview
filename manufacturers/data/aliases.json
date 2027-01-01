@@ -2133,6 +2133,424 @@
     "Danesh Teb Emrooz (DTA)",
     "Danesh Teb Emrooz"
    ]
+  },
+  {
+   "slug": "shams-azma-pishro",
+   "name_fa": "شمس آزما پیشرو طب",
+   "name_en": "Shams Azma Pishro Teb (SAPT)",
+   "aliases": [
+    "شمس آزما پیشرو طب",
+    "Shams Azma Pishro Teb (SAPT)",
+    "Shams Azma Pishro Teb",
+    "SAPT"
+   ]
+  },
+  {
+   "slug": "nikted",
+   "name_fa": "طراحان احساس نیک فناوری",
+   "name_en": "Tarahan Ehsas Nik Fanavari (Nikted)",
+   "aliases": [
+    "طراحان احساس نیک فناوری",
+    "Tarahan Ehsas Nik Fanavari (Nikted)",
+    "Tarahan Ehsas Nik Fanavari",
+    "Nikted"
+   ]
+  },
+  {
+   "slug": "farasout-teb",
+   "name_fa": "فراصوت طب",
+   "name_en": "Farasout Teb",
+   "aliases": [
+    "فراصوت طب",
+    "Farasout Teb"
+   ]
+  },
+  {
+   "slug": "maya-slim-medaria",
+   "name_fa": "مایا اسلیم آریا (مداریا)",
+   "name_en": "Maya Slim Aria (Medaria)",
+   "aliases": [
+    "مایا اسلیم آریا (مداریا)",
+    "مایا اسلیم آریا",
+    "مداریا",
+    "Maya Slim Aria (Medaria)",
+    "Maya Slim Aria",
+    "Medaria"
+   ]
+  },
+  {
+   "slug": "pars-ideal-system",
+   "name_fa": "مهندسی پارس ایده آل سیستم ایرانیان",
+   "name_en": "Pars Ideal System Iranian (PIS)",
+   "aliases": [
+    "مهندسی پارس ایده آل سیستم ایرانیان",
+    "پارس ایده آل سیستم ایرانیان",
+    "Pars Ideal System Iranian (PIS)",
+    "Pars Ideal System Iranian"
+   ]
+  },
+  {
+   "slug": "parnian-gostar-partosanj",
+   "name_fa": "پرنیان گستر پرتو سنج",
+   "name_en": "Parnian Gostar Parto Sanj (PGPS)",
+   "aliases": [
+    "پرنیان گستر پرتو سنج",
+    "Parnian Gostar Parto Sanj (PGPS)",
+    "Parnian Gostar Parto Sanj",
+    "PGPS"
+   ]
+  },
+  {
+   "slug": "cabok-teb",
+   "name_fa": "کابوک طب",
+   "name_en": "Cabok Teb",
+   "aliases": [
+    "کابوک طب",
+    "Cabok Teb"
+   ]
+  },
+  {
+   "slug": "kian-teb-caspian",
+   "name_fa": "کیان طب کاسپین",
+   "name_en": "Kian Teb Caspian",
+   "aliases": [
+    "کیان طب کاسپین",
+    "Kian Teb Caspian"
+   ]
+  },
+  {
+   "slug": "arman-mask",
+   "name_fa": "آرمان ماسک",
+   "name_en": "Arman Mask",
+   "aliases": [
+    "آرمان ماسک",
+    "Arman Mask"
+   ]
+  },
+  {
+   "slug": "arka-salamat-araz",
+   "name_fa": "آرکا سلامت آراز",
+   "name_en": "Arka Salamat Araz",
+   "aliases": [
+    "آرکا سلامت آراز",
+    "Arka Salamat Araz"
+   ]
+  },
+  {
+   "slug": "asa-teb-sharif",
+   "name_fa": "آسا طب شریف",
+   "name_en": "Asa Teb Sharif",
+   "aliases": [
+    "آسا طب شریف",
+    "Asa Teb Sharif"
+   ]
+  },
+  {
+   "slug": "aytek-salamat-novin",
+   "name_fa": "آیتک سلامت نوین آسیا (استوار طب ایرانیان)",
+   "name_en": "Aytek Salamat Novin Asia",
+   "aliases": [
+    "آیتک سلامت نوین آسیا (استوار طب ایرانیان)",
+    "آیتک سلامت نوین آسیا",
+    "استوار طب ایرانیان",
+    "Aytek Salamat Novin Asia"
+   ]
+  },
+  {
+   "slug": "ayria-borna",
+   "name_fa": "آیریا برنا",
+   "name_en": "Ayria Borna (Dr. Borna)",
+   "aliases": [
+    "آیریا برنا",
+    "Ayria Borna (Dr. Borna)",
+    "Ayria Borna",
+    "Dr. Borna"
+   ]
+  },
+  {
+   "slug": "almas-teb-sepahan",
+   "name_fa": "الماس طب سپاهان",
+   "name_en": "Almas Teb Sepahan",
+   "aliases": [
+    "الماس طب سپاهان",
+    "Almas Teb Sepahan"
+   ]
+  },
+  {
+   "slug": "behbood-bartar-balin",
+   "name_fa": "بهبود برتر بالین",
+   "name_en": "Behbood Bartar Balin",
+   "aliases": [
+    "بهبود برتر بالین",
+    "Behbood Bartar Balin"
+   ]
+  },
+  {
+   "slug": "behbood-salamat-mohem",
+   "name_fa": "بهبود سلامت مهم",
+   "name_en": "Behbood Salamat Mohem",
+   "aliases": [
+    "بهبود سلامت مهم",
+    "Behbood Salamat Mohem"
+   ]
+  },
+  {
+   "slug": "behdad-labtron",
+   "name_fa": "بهداد",
+   "name_en": "Behdad (Labtron)",
+   "aliases": [
+    "بهداد",
+    "Behdad (Labtron)",
+    "Behdad",
+    "Labtron"
+   ]
+  },
+  {
+   "slug": "tajhiz-teb-barman",
+   "name_fa": "تجهیز طب بارمان",
+   "name_en": "Tajhiz Teb Barman",
+   "aliases": [
+    "تجهیز طب بارمان",
+    "Tajhiz Teb Barman"
+   ]
+  },
+  {
+   "slug": "toranj-baspar-zangan",
+   "name_fa": "ترنج بسپار سلامت زنگان",
+   "name_en": "Toranj Baspar Salamat Zangan",
+   "aliases": [
+    "ترنج بسپار سلامت زنگان",
+    "Toranj Baspar Salamat Zangan"
+   ]
+  },
+  {
+   "slug": "azar-tajhiz-aras",
+   "name_fa": "تعاونی آذر تجهیز طب ارس",
+   "name_en": "Azar Tajhiz Teb Aras Cooperative",
+   "aliases": [
+    "تعاونی آذر تجهیز طب ارس",
+    "Azar Tajhiz Teb Aras Cooperative"
+   ]
+  },
+  {
+   "slug": "toos-negah",
+   "name_fa": "توس نگاه",
+   "name_en": "Toos Negah",
+   "aliases": [
+    "توس نگاه",
+    "Toos Negah"
+   ]
+  },
+  {
+   "slug": "hami-nozad-pars",
+   "name_fa": "حامی نوزاد پارس",
+   "name_en": "Hami Nozad Pars",
+   "aliases": [
+    "حامی نوزاد پارس",
+    "Hami Nozad Pars"
+   ]
+  },
+  {
+   "slug": "daroo-sahel",
+   "name_fa": "دارو ساحل",
+   "name_en": "Daroo Sahel",
+   "aliases": [
+    "دارو ساحل",
+    "Daroo Sahel"
+   ]
+  },
+  {
+   "slug": "dayrak-sanat-darman",
+   "name_fa": "دایراک صنعت درمان",
+   "name_en": "Dayrak Sanat Darman",
+   "aliases": [
+    "دایراک صنعت درمان",
+    "Dayrak Sanat Darman"
+   ]
+  },
+  {
+   "slug": "rad-teb-naghsh-jahan",
+   "name_fa": "راد طب نقش جهان",
+   "name_en": "Rad Teb Naghsh Jahan",
+   "aliases": [
+    "راد طب نقش جهان",
+    "Rad Teb Naghsh Jahan"
+   ]
+  },
+  {
+   "slug": "rojin-hamd-aria",
+   "name_fa": "روژین حمد آریا",
+   "name_en": "Rojin Hamd Aria (ROHA)",
+   "aliases": [
+    "روژین حمد آریا",
+    "Rojin Hamd Aria (ROHA)",
+    "Rojin Hamd Aria",
+    "ROHA"
+   ]
+  },
+  {
+   "slug": "soha-rokh-fars",
+   "name_fa": "سها رخ طب فارس",
+   "name_en": "Soha Rokh Teb Fars",
+   "aliases": [
+    "سها رخ طب فارس",
+    "Soha Rokh Teb Fars"
+   ]
+  },
+  {
+   "slug": "safe-pooshan-mehr",
+   "name_fa": "سیف پوشان مهر گستر",
+   "name_en": "Safe Pooshan Mehr Gostar",
+   "aliases": [
+    "سیف پوشان مهر گستر",
+    "Safe Pooshan Mehr Gostar"
+   ]
+  },
+  {
+   "slug": "sina-fidar-kimia",
+   "name_fa": "سینا فیدار کیمیا",
+   "name_en": "Sina Fidar Kimia",
+   "aliases": [
+    "سینا فیدار کیمیا",
+    "Sina Fidar Kimia"
+   ]
+  },
+  {
+   "slug": "iran-dental-industries",
+   "name_fa": "صنایع دندانپزشکی ایران",
+   "name_en": "Iran Dental Industries (IDI)",
+   "aliases": [
+    "صنایع دندانپزشکی ایران",
+    "دندانپزشکی ایران",
+    "Iran Dental Industries (IDI)",
+    "Iran Dental Industries"
+   ]
+  },
+  {
+   "slug": "teb-sanat-yasin",
+   "name_fa": "طب و صنعت یاسین",
+   "name_en": "Teb & Sanat Yasin",
+   "aliases": [
+    "طب و صنعت یاسین",
+    "Teb & Sanat Yasin"
+   ]
+  },
+  {
+   "slug": "teb-pardis-keyhan",
+   "name_fa": "طب پردیس کیهان",
+   "name_en": "Teb Pardis Keyhan",
+   "aliases": [
+    "طب پردیس کیهان",
+    "Teb Pardis Keyhan"
+   ]
+  },
+  {
+   "slug": "tebi-madaran",
+   "name_fa": "طبی مادران",
+   "name_en": "Tebi Madaran",
+   "aliases": [
+    "طبی مادران",
+    "Tebi Madaran"
+   ]
+  },
+  {
+   "slug": "zarif-polymer-sepahan",
+   "name_fa": "ظریف پلیمر سپاهان",
+   "name_en": "Zarif Polymer Sepahan",
+   "aliases": [
+    "ظریف پلیمر سپاهان",
+    "Zarif Polymer Sepahan"
+   ]
+  },
+  {
+   "slug": "aali-payam",
+   "name_fa": "عالی پیام",
+   "name_en": "Aali Payam Medical Engineering",
+   "aliases": [
+    "عالی پیام",
+    "Aali Payam Medical Engineering"
+   ]
+  },
+  {
+   "slug": "faraz-mehr-isfahan",
+   "name_fa": "فراز مهر اصفهان",
+   "name_en": "Faraz Mehr Isfahan",
+   "aliases": [
+    "فراز مهر اصفهان",
+    "Faraz Mehr Isfahan"
+   ]
+  },
+  {
+   "slug": "mozhan-teb-rahyab",
+   "name_fa": "موژان طب ره یاب",
+   "name_en": "Mozhan Teb Rahyab",
+   "aliases": [
+    "موژان طب ره یاب",
+    "Mozhan Teb Rahyab"
+   ]
+  },
+  {
+   "slug": "navid-ekbatan",
+   "name_fa": "نوید اکباتان",
+   "name_en": "Navid Ekbatan Dental Industries",
+   "aliases": [
+    "نوید اکباتان",
+    "Navid Ekbatan Dental Industries"
+   ]
+  },
+  {
+   "slug": "hoora-teb-khoramdareh",
+   "name_fa": "هورا طب خرمدره",
+   "name_en": "Hoora Teb Khoramdareh",
+   "aliases": [
+    "هورا طب خرمدره",
+    "Hoora Teb Khoramdareh"
+   ]
+  },
+  {
+   "slug": "hepasco",
+   "name_fa": "هپاسکو",
+   "name_en": "Hepasco",
+   "aliases": [
+    "هپاسکو",
+    "Hepasco"
+   ]
+  },
+  {
+   "slug": "pars-pad",
+   "name_fa": "پارس پاد",
+   "name_en": "Pars Pad",
+   "aliases": [
+    "پارس پاد",
+    "Pars Pad"
+   ]
+  },
+  {
+   "slug": "persa-teb",
+   "name_fa": "پرسا طب",
+   "name_en": "Persa Teb",
+   "aliases": [
+    "پرسا طب",
+    "Persa Teb"
+   ]
+  },
+  {
+   "slug": "ofogh-teb",
+   "name_fa": "پزشکی افق طب",
+   "name_en": "Pezeshki Ofogh Teb",
+   "aliases": [
+    "پزشکی افق طب",
+    "Pezeshki Ofogh Teb"
+   ]
+  },
+  {
+   "slug": "payam-avaran-salamat",
+   "name_fa": "پیام آوران سلامت پایدار",
+   "name_en": "Payam Avaran Salamat Paydar",
+   "aliases": [
+    "پیام آوران سلامت پایدار",
+    "Payam Avaran Salamat Paydar"
+   ]
   }
  ]
 }

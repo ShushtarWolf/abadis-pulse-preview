@@ -1598,5 +1598,536 @@
   "city": "تهران",
   "source_location": "تهران",
   "geocoder": "Nominatim"
+ },
+ "ehya-darman": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "osveh-asia": {
+  "lat": 36.2974945,
+  "lng": 59.6059232,
+  "precision": "city",
+  "query": "مشهد",
+  "city": "مشهد",
+  "source_location": "مشهد",
+  "geocoder": "Nominatim"
+ },
+ "electro-saze-damoon": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "electronic-bartar": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "nasir-bioprocessing": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "saramad-teb-parayeh": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "negar-andishgan": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "tanin-pardaz-pasargad": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "fonoon-teb-naghsh-jahan": {
+  "lat": 32.6707877,
+  "lng": 51.6650002,
+  "precision": "city",
+  "query": "اصفهان",
+  "city": "اصفهان",
+  "source_location": "اصفهان",
+  "geocoder": "Nominatim"
+ },
+ "med-fanavaran-plus": {
+  "lat": 35.83266,
+  "lng": 50.99155,
+  "precision": "city",
+  "query": "کرج",
+  "city": "کرج",
+  "source_location": "کرج",
+  "geocoder": "Nominatim"
+ },
+ "madar-salamat": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "media-kavosh": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "nabz-hoshmand-salamat": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "sana-shafa-raspina": {
+  "lat": 35.83266,
+  "lng": 50.99155,
+  "precision": "city",
+  "query": "کرج",
+  "city": "کرج",
+  "source_location": "کرج",
+  "geocoder": "Nominatim"
+ },
+ "salamat-gostaran-pardis": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "tarah-tajhiz-pooyesh": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "moj-pardaz-tasvir": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "parmedic": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "piyavar": {
+  "lat": 35.6659,
+  "lng": 50.9767,
+  "precision": "city",
+  "query": "ملارد",
+  "city": "ملارد",
+  "source_location": "ملارد",
+  "geocoder": "Nominatim"
+ },
+ "arman-emdad-kimia": {
+  "lat": 36.2974945,
+  "lng": 59.6059232,
+  "precision": "city",
+  "query": "مشهد",
+  "city": "مشهد",
+  "source_location": "مشهد",
+  "geocoder": "Nominatim"
+ },
+ "aria-barman-ilia": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "aria-tajhiz-ebnesina": {
+  "lat": 35.0213,
+  "lng": 50.3566,
+  "precision": "city",
+  "query": "ساوه",
+  "city": "ساوه",
+  "source_location": "ساوه",
+  "geocoder": "Nominatim"
+ },
+ "shokooh-darman-yaran": {
+  "lat": 34.6399,
+  "lng": 50.8759,
+  "precision": "city",
+  "query": "قم",
+  "city": "قم",
+  "source_location": "قم",
+  "geocoder": "Nominatim"
+ },
+ "arian-sorang": {
+  "lat": 34.3142,
+  "lng": 47.065,
+  "precision": "city",
+  "query": "کرمانشاه",
+  "city": "کرمانشاه",
+  "source_location": "کرمانشاه",
+  "geocoder": "Nominatim"
+ },
+ "atlas-sorang": {
+  "lat": 37.5527,
+  "lng": 45.0761,
+  "precision": "city",
+  "query": "ارومیه",
+  "city": "ارومیه",
+  "source_location": "ارومیه",
+  "geocoder": "Nominatim"
+ },
+ "ilam-sorang": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "alvand-shimi-tuyserkan": {
+  "lat": 34.5481,
+  "lng": 48.4467,
+  "precision": "city",
+  "query": "تویسرکان",
+  "city": "تویسرکان",
+  "source_location": "تویسرکان",
+  "geocoder": "Nominatim"
+ },
+ "sorang-shafa": {
+  "lat": 36.6769,
+  "lng": 48.4963,
+  "precision": "city",
+  "query": "زنجان",
+  "city": "زنجان",
+  "source_location": "زنجان",
+  "geocoder": "Nominatim"
+ },
+ "homa-sorang": {
+  "lat": 31.3183,
+  "lng": 48.6706,
+  "precision": "city",
+  "query": "اهواز",
+  "city": "اهواز",
+  "source_location": "اهواز",
+  "geocoder": "Nominatim"
+ },
+ "novin-band-isfahan": {
+  "lat": 32.6707877,
+  "lng": 51.6650002,
+  "precision": "city",
+  "query": "اصفهان",
+  "city": "اصفهان",
+  "source_location": "اصفهان",
+  "geocoder": "Nominatim"
+ },
+ "shams-azma-pishro": {
+  "lat": 36.2974945,
+  "lng": 59.6059232,
+  "precision": "city",
+  "query": "مشهد",
+  "city": "مشهد",
+  "source_location": "مشهد",
+  "geocoder": "Nominatim"
+ },
+ "nikted": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "farasout-teb": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "parnian-gostar-partosanj": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "cabok-teb": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "kian-teb-caspian": {
+  "lat": 37.2636,
+  "lng": 49.9444,
+  "precision": "city",
+  "query": "آستانه اشرفیه",
+  "city": "آستانه اشرفیه",
+  "source_location": "آستانه اشرفیه",
+  "geocoder": "Nominatim"
+ },
+ "arman-mask": {
+  "lat": 36.655,
+  "lng": 51.4204,
+  "precision": "city",
+  "query": "چالوس",
+  "city": "چالوس",
+  "source_location": "چالوس",
+  "geocoder": "Nominatim"
+ },
+ "arka-salamat-araz": {
+  "lat": 38.08,
+  "lng": 46.2919,
+  "precision": "city",
+  "query": "تبریز",
+  "city": "تبریز",
+  "source_location": "تبریز",
+  "geocoder": "Nominatim"
+ },
+ "almas-teb-sepahan": {
+  "lat": 32.6707877,
+  "lng": 51.6650002,
+  "precision": "city",
+  "query": "اصفهان",
+  "city": "اصفهان",
+  "source_location": "اصفهان",
+  "geocoder": "Nominatim"
+ },
+ "behbood-bartar-balin": {
+  "lat": 35.3242,
+  "lng": 51.6457,
+  "precision": "city",
+  "query": "ورامین",
+  "city": "ورامین",
+  "source_location": "ورامین",
+  "geocoder": "Nominatim"
+ },
+ "behbood-salamat-mohem": {
+  "lat": 35.5935,
+  "lng": 51.44,
+  "precision": "city",
+  "query": "ری",
+  "city": "ری",
+  "source_location": "ری",
+  "geocoder": "Nominatim"
+ },
+ "behdad-labtron": {
+  "lat": 36.6769,
+  "lng": 48.4963,
+  "precision": "city",
+  "query": "زنجان",
+  "city": "زنجان",
+  "source_location": "زنجان",
+  "geocoder": "Nominatim"
+ },
+ "tajhiz-teb-barman": {
+  "lat": 35.7248,
+  "lng": 50.3661,
+  "precision": "city",
+  "query": "اشتهارد",
+  "city": "اشتهارد",
+  "source_location": "اشتهارد",
+  "geocoder": "Nominatim"
+ },
+ "toranj-baspar-zangan": {
+  "lat": 36.6769,
+  "lng": 48.4963,
+  "precision": "city",
+  "query": "زنجان",
+  "city": "زنجان",
+  "source_location": "زنجان",
+  "geocoder": "Nominatim"
+ },
+ "azar-tajhiz-aras": {
+  "lat": 38.08,
+  "lng": 46.2919,
+  "precision": "province",
+  "query": "آذربایجان شرقی",
+  "city": "تبریز",
+  "source_location": "آذربایجان شرقی",
+  "geocoder": "Nominatim"
+ },
+ "toos-negah": {
+  "lat": 36.2974945,
+  "lng": 59.6059232,
+  "precision": "city",
+  "query": "مشهد",
+  "city": "مشهد",
+  "source_location": "مشهد",
+  "geocoder": "Nominatim"
+ },
+ "dayrak-sanat-darman": {
+  "lat": 34.3142,
+  "lng": 47.065,
+  "precision": "city",
+  "query": "کرمانشاه",
+  "city": "کرمانشاه",
+  "source_location": "کرمانشاه",
+  "geocoder": "Nominatim"
+ },
+ "rad-teb-naghsh-jahan": {
+  "lat": 32.6707877,
+  "lng": 51.6650002,
+  "precision": "city",
+  "query": "اصفهان",
+  "city": "اصفهان",
+  "source_location": "اصفهان",
+  "geocoder": "Nominatim"
+ },
+ "rojin-hamd-aria": {
+  "lat": 38.08,
+  "lng": 46.2919,
+  "precision": "city",
+  "query": "تبریز",
+  "city": "تبریز",
+  "source_location": "تبریز",
+  "geocoder": "Nominatim"
+ },
+ "soha-rokh-fars": {
+  "lat": 29.6060218,
+  "lng": 52.5378041,
+  "precision": "city",
+  "query": "شیراز",
+  "city": "شیراز",
+  "source_location": "شیراز",
+  "geocoder": "Nominatim"
+ },
+ "iran-dental-industries": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "tebi-madaran": {
+  "lat": 35.4846,
+  "lng": 51.0829,
+  "precision": "city",
+  "query": "رباط‌کریم",
+  "city": "رباط‌کریم",
+  "source_location": "رباط‌کریم",
+  "geocoder": "Nominatim"
+ },
+ "zarif-polymer-sepahan": {
+  "lat": 32.3465,
+  "lng": 51.5045,
+  "precision": "city",
+  "query": "مبارکه",
+  "city": "مبارکه",
+  "source_location": "مبارکه",
+  "geocoder": "Nominatim"
+ },
+ "aali-payam": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "faraz-mehr-isfahan": {
+  "lat": 32.3465,
+  "lng": 51.5045,
+  "precision": "city",
+  "query": "مبارکه",
+  "city": "مبارکه",
+  "source_location": "مبارکه",
+  "geocoder": "Nominatim"
+ },
+ "navid-ekbatan": {
+  "lat": 35.4846,
+  "lng": 51.0829,
+  "precision": "city",
+  "query": "رباط‌کریم",
+  "city": "رباط‌کریم",
+  "source_location": "رباط‌کریم",
+  "geocoder": "Nominatim"
+ },
+ "hoora-teb-khoramdareh": {
+  "lat": 36.2031,
+  "lng": 49.1869,
+  "precision": "city",
+  "query": "خرمدره",
+  "city": "خرمدره",
+  "source_location": "خرمدره",
+  "geocoder": "Nominatim"
+ },
+ "hepasco": {
+  "lat": 35.5935,
+  "lng": 51.44,
+  "precision": "city",
+  "query": "ری",
+  "city": "ری",
+  "source_location": "ری",
+  "geocoder": "Nominatim"
+ },
+ "pars-pad": {
+  "lat": 35.9554,
+  "lng": 50.6061,
+  "precision": "city",
+  "query": "نظرآباد",
+  "city": "نظرآباد",
+  "source_location": "نظرآباد",
+  "geocoder": "Nominatim"
  }
 }
