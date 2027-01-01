@@ -52,10 +52,38 @@
   }
   summary();
 
+  var CAT_ICON = {
+    "مصرفی و یکبارمصرف": '<path d="M14.5 3.5l6 6"/><path d="M16.5 5.5l-9 9"/><path d="M6 13l5 5"/><path d="M4 20l3.5-3.5"/><path d="M9 10l2 2"/><path d="M11.5 7.5l2 2"/><path d="M18 2.5l3.5 3.5"/>',
+    "آزمایشگاهی و تشخیص (IVD)": '<path d="M6 20h12"/><path d="M9 20v-3h6v3"/><path d="M12 17c3.5 0 6-2.4 6-6"/><path d="M9.5 4.5l4 4"/><path d="M8 6l5.5 5.5"/><path d="M7 14h5"/>',
+    "جراحی و اتاق عمل": '<path d="M4 20l7-7"/><path d="M10 14l6.5-8.5c.6-.8 1.8-.9 2.5-.2l.7.7c.7.7.6 1.9-.2 2.5L11 15"/><path d="M14.5 8.5l2 2"/>',
+    "پایش، قلب و مراقبت ویژه": '<path d="M3 12h4l2-5 3 10 2-5h7"/>',
+    "ارتوپدی و ایمپلنت": '<path d="M8.5 8.5c-1.2-2.2-4.2-2-4.8.2-.4 1.4.6 2.4 1.6 2.6-1 .3-1.8 1.4-1.4 2.7.6 2.1 3.5 2.2 4.6.2l7-7c1.1-2 4-1.9 4.6.2.4 1.3-.4 2.4-1.4 2.7 1 .2 2 1.2 1.6 2.6-.6 2.2-3.6 2.4-4.8.2"/>',
+    "تجهیزات بیمارستانی و هتلینگ": '<path d="M3 18V8"/><path d="M3 14h18v4"/><path d="M21 18v-3"/><path d="M7 14v-3h5v3"/><path d="M12 11h6a3 3 0 0 1 3 3"/>',
+    "دندانپزشکی": '<path d="M12 4c-2.2-1.6-5.5-.6-6 2.2-.4 2 .4 3.6.8 5.4.4 1.8.3 4.2 1.4 6.2.6 1.1 1.8 1 2.1-.2l.7-3c.2-.8 1.8-.8 2 0l.7 3c.3 1.2 1.5 1.3 2.1.2 1.1-2 1-4.4 1.4-6.2.4-1.8 1.2-3.4.8-5.4C17.5 3.4 14.2 2.4 12 4z"/>',
+    "تصویربرداری و حفاظت پرتوی": '<path d="M4 8V5h3"/><path d="M17 5h3v3"/><path d="M20 16v3h-3"/><path d="M7 19H4v-3"/><path d="M8 12h8"/><path d="M12 8v8"/>',
+    "توانبخشی و فیزیوتراپی": '<circle cx="12" cy="5" r="1.6"/><path d="M12 8v5h4l2 5"/><path d="M8 11.5A5 5 0 1 0 16.5 17"/><path d="M12 13H9"/>'
+  };
+  var CROSS = '<path d="M12 5v14"/><path d="M5 12h14"/><rect x="3.5" y="3.5" width="17" height="17" rx="4"/>';
+  function avatarNode(c) {
+    var span = el("span", "av sm" + (c.logo ? " has-logo" : " cat-icon"));
+    span.setAttribute("aria-hidden", "true");
+    if (c.logo) {
+      var img = document.createElement("img");
+      img.src = base + c.logo;
+      img.alt = "";
+      span.appendChild(img);
+    } else {
+      span.innerHTML = '<svg class="av-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + (CAT_ICON[c.category] || CROSS) + '</svg>';
+    }
+    return span;
+  }
   function popup(c) {
     var box = el("div", "map-pop");
     box.dir = "rtl";
-    box.appendChild(el("strong", "map-pop-name", c.name));
+    var head = el("div", "map-pop-head");
+    head.appendChild(avatarNode(c));
+    head.appendChild(el("strong", "map-pop-name", c.name));
+    box.appendChild(head);
     var tags = el("div", "map-pop-tags");
     tags.appendChild(el("span", "pill cat", c.category));
     if (c.ours) tags.appendChild(el("span", "pill ours", "شرکت ما"));
