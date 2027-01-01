@@ -3748,6 +3748,188 @@
     "Toseeh Madar Hero",
     "Roxana Medical"
    ]
+  },
+  {
+   "slug": "tousan-ehya-nozad",
+   "name_fa": "تولید سیستم های احیا نوزاد -توسان",
+   "name_en": "Tousan Neonatal Resuscitation",
+   "aliases": [
+    "تولید سیستم های احیا نوزاد -توسان",
+    "Tousan Neonatal Resuscitation"
+   ]
+  },
+  {
+   "slug": "darman-tajhiz-yaran",
+   "name_fa": "تولیدی و بازرگانی درمان تجهیز یاران",
+   "name_en": "Darman Tajhiz Yaran",
+   "aliases": [
+    "تولیدی و بازرگانی درمان تجهیز یاران",
+    "و بازرگانی درمان تجهیز یاران",
+    "Darman Tajhiz Yaran"
+   ]
+  },
+  {
+   "slug": "samar-hamd-aria",
+   "name_fa": "ثمر حمد آریا",
+   "name_en": "Samar Hamd Aria",
+   "aliases": [
+    "ثمر حمد آریا",
+    "Samar Hamd Aria"
+   ]
+  },
+  {
+   "slug": "jahan-tajhiz-hakim",
+   "name_fa": "جهان تجهیز حکیم",
+   "name_en": "Jahan Tajhiz Hakim",
+   "aliases": [
+    "جهان تجهیز حکیم",
+    "Jahan Tajhiz Hakim"
+   ]
+  },
+  {
+   "slug": "dana-baspar",
+   "name_fa": "دانا بسپار",
+   "name_en": "Dana Baspar",
+   "aliases": [
+    "دانا بسپار",
+    "Dana Baspar"
+   ]
+  },
+  {
+   "slug": "dana-gostar-arman-behnood",
+   "name_fa": "دانا گستر آرمان بهنود",
+   "name_en": "Dana Gostar Arman Behnood",
+   "aliases": [
+    "دانا گستر آرمان بهنود",
+    "Dana Gostar Arman Behnood"
+   ]
+  },
+  {
+   "slug": "danyar-darman-dayan",
+   "name_fa": "دانیار درمان دایان",
+   "name_en": "Danyar Darman Dayan (3D)",
+   "aliases": [
+    "دانیار درمان دایان",
+    "Danyar Darman Dayan"
+   ]
+  },
+  {
+   "slug": "darman-teb-sobhan",
+   "name_fa": "درمان طب سبحان",
+   "name_en": "Darman Teb Sobhan",
+   "aliases": [
+    "درمان طب سبحان",
+    "Darman Teb Sobhan"
+   ]
+  },
+  {
+   "slug": "donya-steel-tarh-iranian",
+   "name_fa": "دنیا استیل طرح ایرانیان",
+   "name_en": "Donya Steel Tarh Iranian",
+   "aliases": [
+    "دنیا استیل طرح ایرانیان",
+    "Donya Steel Tarh Iranian"
+   ]
+  },
+  {
+   "slug": "diba-ebtekar-mehrad",
+   "name_fa": "دیبا ابتکار مهراد",
+   "name_en": "Diba Ebtekar Mehrad (DEM)",
+   "aliases": [
+    "دیبا ابتکار مهراد",
+    "Diba Ebtekar Mehrad"
+   ]
+  },
+  {
+   "slug": "razan-pardaz-tehran",
+   "name_fa": "رازان پرداز تهران",
+   "name_en": "Razan Pardaz Tehran",
+   "aliases": [
+    "رازان پرداز تهران",
+    "Razan Pardaz Tehran"
+   ]
+  },
+  {
+   "slug": "raga-gostaresh-haris",
+   "name_fa": "راگا گسترش هریس",
+   "name_en": "Raga Gostaresh Haris",
+   "aliases": [
+    "راگا گسترش هریس",
+    "Raga Gostaresh Haris"
+   ]
+  },
+  {
+   "slug": "raha-teb-sanat-diba",
+   "name_fa": "رها طب و صنعت دیبا",
+   "name_en": "Raha Teb o Sanat Diba",
+   "aliases": [
+    "رها طب و صنعت دیبا",
+    "Raha Teb o Sanat Diba"
+   ]
+  },
+  {
+   "slug": "zhal-tajhiz",
+   "name_fa": "ژال تجهیز",
+   "name_en": "Zhal Tajhiz",
+   "aliases": [
+    "ژال تجهیز",
+    "Zhal Tajhiz"
+   ]
+  },
+  {
+   "slug": "saei-polymer-danesh",
+   "name_fa": "ساعی پلیمر دانش",
+   "name_en": "Saei Polymer Danesh",
+   "aliases": [
+    "ساعی پلیمر دانش",
+    "Saei Polymer Danesh"
+   ]
+  },
+  {
+   "slug": "arnika-biomedical",
+   "name_fa": "سامانه های زیست پزشکی آرنیکا",
+   "name_en": "Arnika Biomedical Systems",
+   "aliases": [
+    "سامانه های زیست پزشکی آرنیکا",
+    "Arnika Biomedical Systems"
+   ]
+  },
+  {
+   "slug": "sanyar-tajhiz-majdi",
+   "name_fa": "سانیار تجهیز مجدی",
+   "name_en": "Sanyar Tajhiz Majdi",
+   "aliases": [
+    "سانیار تجهیز مجدی",
+    "Sanyar Tajhiz Majdi"
+   ]
+  },
+  {
+   "slug": "soheil-gaz-tehran",
+   "name_fa": "سهیل گاز تهران",
+   "name_en": "Soheil Gaz Tehran",
+   "aliases": [
+    "سهیل گاز تهران",
+    "Soheil Gaz Tehran"
+   ]
+  },
+  {
+   "slug": "schick-teb-persia",
+   "name_fa": "شیک طب پرشیا",
+   "name_en": "Schick Teb Persia",
+   "aliases": [
+    "شیک طب پرشیا",
+    "Schick Teb Persia"
+   ]
+  },
+  {
+   "slug": "tavanmehr-teb-jonoob",
+   "name_fa": "صنایع مهندسی توانبخشی توانمهر طب جنوب",
+   "name_en": "Tavanmehr Teb Jonoob",
+   "aliases": [
+    "صنایع مهندسی توانبخشی توانمهر طب جنوب",
+    "مهندسی توانبخشی توانمهر طب جنوب",
+    "Tavanmehr Teb Jonoob"
+   ]
   }
  ]
 }

@@ -2741,5 +2741,77 @@
   "city": "قم",
   "source_location": "قم",
   "geocoder": "Nominatim"
+ },
+ "darman-tajhiz-yaran": {
+  "lat": 34.6399,
+  "lng": 50.8759,
+  "precision": "city",
+  "query": "قم",
+  "city": "قم",
+  "source_location": "قم",
+  "geocoder": "Nominatim"
+ },
+ "samar-hamd-aria": {
+  "lat": 38.0792,
+  "lng": 46.2887,
+  "precision": "city",
+  "query": "تبریز",
+  "city": "تبریز",
+  "source_location": "تبریز",
+  "geocoder": "Nominatim"
+ },
+ "donya-steel-tarh-iranian": {
+  "lat": 35.5935,
+  "lng": 51.44,
+  "precision": "city",
+  "query": "ری",
+  "city": "ری",
+  "source_location": "ری",
+  "geocoder": "Nominatim"
+ },
+ "razan-pardaz-tehran": {
+  "lat": 35.4819,
+  "lng": 51.6803,
+  "precision": "city",
+  "query": "پاکدشت",
+  "city": "پاکدشت",
+  "source_location": "پاکدشت",
+  "geocoder": "Nominatim"
+ },
+ "zhal-tajhiz": {
+  "lat": 35.83266,
+  "lng": 50.99155,
+  "precision": "city",
+  "query": "کرج",
+  "city": "کرج",
+  "source_location": "کرج",
+  "geocoder": "Nominatim"
+ },
+ "soheil-gaz-tehran": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "schick-teb-persia": {
+  "lat": 35.4846,
+  "lng": 51.0829,
+  "precision": "city",
+  "query": "رباط کریم",
+  "city": "رباط کریم",
+  "source_location": "رباط کریم",
+  "geocoder": "Nominatim"
+ },
+ "tavanmehr-teb-jonoob": {
+  "lat": 29.591768,
+  "lng": 52.5836982,
+  "precision": "city",
+  "query": "شیراز",
+  "city": "شیراز",
+  "source_location": "شیراز",
+  "geocoder": "Nominatim"
  }
 }
