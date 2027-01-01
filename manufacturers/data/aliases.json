@@ -2551,6 +2551,187 @@
     "پیام آوران سلامت پایدار",
     "Payam Avaran Salamat Paydar"
    ]
+  },
+  {
+   "slug": "pishgaman-rah-teb",
+   "name_fa": "پیشگامان راه طب",
+   "name_en": "Pishgaman Rah Teb (PRT)",
+   "aliases": [
+    "پیشگامان راه طب",
+    "Pishgaman Rah Teb (PRT)",
+    "Pishgaman Rah Teb"
+   ]
+  },
+  {
+   "slug": "kiana-darman",
+   "name_fa": "کیانا درمان",
+   "name_en": "Kiana Darman",
+   "aliases": [
+    "کیانا درمان",
+    "Kiana Darman"
+   ]
+  },
+  {
+   "slug": "kimia-gene-pars",
+   "name_fa": "کیمیا ژن پژوه پارس",
+   "name_en": "Kimia Gene Pazhouh Pars",
+   "aliases": [
+    "کیمیا ژن پژوه پارس",
+    "Kimia Gene Pazhouh Pars"
+   ]
+  },
+  {
+   "slug": "ebtekar-tajhiz-yekta",
+   "name_fa": "ابتکار تجهیز طب یکتا",
+   "name_en": "Ebtekar Tajhiz Teb Yekta",
+   "aliases": [
+    "ابتکار تجهیز طب یکتا",
+    "Ebtekar Tajhiz Teb Yekta"
+   ]
+  },
+  {
+   "slug": "eshragh-dibaj",
+   "name_fa": "اشراق دیباج",
+   "name_en": "Eshragh Dibaj",
+   "aliases": [
+    "اشراق دیباج",
+    "Eshragh Dibaj"
+   ]
+  },
+  {
+   "slug": "bita-salamat-parya",
+   "name_fa": "بیتا سلامت پریا",
+   "name_en": "Bita Salamat Parya",
+   "aliases": [
+    "بیتا سلامت پریا",
+    "Bita Salamat Parya"
+   ]
+  },
+  {
+   "slug": "rangdaneh-qom",
+   "name_fa": "تولیدی شیمیائی رنگ دانه قم",
+   "name_en": "Rangdaneh Qom Chemical",
+   "aliases": [
+    "تولیدی شیمیائی رنگ دانه قم",
+    "شیمیائی رنگ دانه قم",
+    "Rangdaneh Qom Chemical"
+   ]
+  },
+  {
+   "slug": "behban-shimi",
+   "name_fa": "دارویی به بان شیمی",
+   "name_en": "Behban Shimi Pharmaceutical",
+   "aliases": [
+    "دارویی به بان شیمی",
+    "Behban Shimi Pharmaceutical"
+   ]
+  },
+  {
+   "slug": "rad-teb",
+   "name_fa": "راد طب",
+   "name_en": "Rad Teb",
+   "aliases": [
+    "راد طب",
+    "Rad Teb"
+   ]
+  },
+  {
+   "slug": "raymand-teb-asia",
+   "name_fa": "رای مند طب آسیا",
+   "name_en": "Raymand Teb Asia",
+   "aliases": [
+    "رای مند طب آسیا",
+    "Raymand Teb Asia"
+   ]
+  },
+  {
+   "slug": "sarmad-darman",
+   "name_fa": "سرمد درمان",
+   "name_en": "Sarmad Darman",
+   "aliases": [
+    "سرمد درمان",
+    "Sarmad Darman"
+   ]
+  },
+  {
+   "slug": "shafa-dard",
+   "name_fa": "شفا درد",
+   "name_en": "Shafa Dard",
+   "aliases": [
+    "شفا درد",
+    "Shafa Dard"
+   ]
+  },
+  {
+   "slug": "sairan-med",
+   "name_fa": "صنایع الکترو اپتیك اصفهان (صا ایران)",
+   "name_en": "Isfahan Electro-Optics Industries (SAIRAN Med)",
+   "aliases": [
+    "صنایع الکترو اپتیك اصفهان (صا ایران)",
+    "صنایع الکترو اپتیك اصفهان",
+    "صا ایران",
+    "الکترو اپتیك اصفهان",
+    "Isfahan Electro-Optics Industries (SAIRAN Med)",
+    "Isfahan Electro-Optics Industries",
+    "SAIRAN Med"
+   ]
+  },
+  {
+   "slug": "sanaye-pezeshki-pharmed",
+   "name_fa": "صنایع پزشکی فارمد",
+   "name_en": "Sanaye Pezeshki Pharmed",
+   "aliases": [
+    "صنایع پزشکی فارمد",
+    "فارمد",
+    "پزشکی فارمد",
+    "Sanaye Pezeshki Pharmed"
+   ]
+  },
+  {
+   "slug": "raybod-medical",
+   "name_fa": "فناوران پزشکی رایبد علم و صنعت",
+   "name_en": "Fanavaran Pezeshki Raybod Elm va Sanat",
+   "aliases": [
+    "فناوران پزشکی رایبد علم و صنعت",
+    "Fanavaran Pezeshki Raybod Elm va Sanat"
+   ]
+  },
+  {
+   "slug": "nano-daroo-alborz",
+   "name_fa": "فناوری نانو دارو البرز",
+   "name_en": "Fanavari Nano Daroo Alborz",
+   "aliases": [
+    "فناوری نانو دارو البرز",
+    "Fanavari Nano Daroo Alborz"
+   ]
+  },
+  {
+   "slug": "mobtakeran-salamat-fakher",
+   "name_fa": "مبتکران سلامت فاخر",
+   "name_en": "Mobtakeran Salamat Fakher (MSF)",
+   "aliases": [
+    "مبتکران سلامت فاخر",
+    "Mobtakeran Salamat Fakher (MSF)",
+    "Mobtakeran Salamat Fakher"
+   ]
+  },
+  {
+   "slug": "maham-tajhizat-parla",
+   "name_fa": "مهام تجهیزات پارلا",
+   "name_en": "Maham Tajhizat Parla",
+   "aliases": [
+    "مهام تجهیزات پارلا",
+    "Maham Tajhizat Parla"
+   ]
+  },
+  {
+   "slug": "nano-narin-teb",
+   "name_fa": "نانو فناوران نارین طب",
+   "name_en": "Nano Fanavaran Narin Teb",
+   "aliases": [
+    "نانو فناوران نارین طب",
+    "Nano Fanavaran Narin Teb"
+   ]
   }
  ]
 }

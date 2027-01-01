@@ -2129,5 +2129,77 @@
   "city": "نظرآباد",
   "source_location": "نظرآباد",
   "geocoder": "Nominatim"
+ },
+ "kiana-darman": {
+  "lat": 36.491,
+  "lng": 51.1489,
+  "precision": "city",
+  "query": "کلاردشت",
+  "city": "کلاردشت",
+  "source_location": "کلاردشت",
+  "geocoder": "Nominatim"
+ },
+ "ebtekar-tajhiz-yekta": {
+  "lat": 36.641,
+  "lng": 52.9121,
+  "precision": "city",
+  "query": "جویبار",
+  "city": "جویبار",
+  "source_location": "جویبار",
+  "geocoder": "Nominatim"
+ },
+ "eshragh-dibaj": {
+  "lat": 36.1683,
+  "lng": 54.348,
+  "precision": "city",
+  "query": "دامغان",
+  "city": "دامغان",
+  "source_location": "دامغان",
+  "geocoder": "Nominatim"
+ },
+ "rangdaneh-qom": {
+  "lat": 34.6399,
+  "lng": 50.8759,
+  "precision": "city",
+  "query": "قم",
+  "city": "قم",
+  "source_location": "قم",
+  "geocoder": "Nominatim"
+ },
+ "sairan-med": {
+  "lat": 32.6707877,
+  "lng": 51.6650002,
+  "precision": "city",
+  "query": "اصفهان",
+  "city": "اصفهان",
+  "source_location": "اصفهان",
+  "geocoder": "Nominatim"
+ },
+ "nano-daroo-alborz": {
+  "lat": 35.83266,
+  "lng": 50.99155,
+  "precision": "city",
+  "query": "کرج",
+  "city": "کرج",
+  "source_location": "کرج",
+  "geocoder": "Nominatim"
+ },
+ "mobtakeran-salamat-fakher": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "nano-narin-teb": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
  }
 }
