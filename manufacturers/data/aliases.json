@@ -694,6 +694,213 @@
     "دیبا طب توس",
     "Diba Teb Toos"
    ]
+  },
+  {
+   "slug": "saria-mehr",
+   "name_fa": "ساریا مهر",
+   "name_en": "Saria Mehr",
+   "aliases": [
+    "ساریا مهر",
+    "Saria Mehr"
+   ]
+  },
+  {
+   "slug": "sahl-gostaran-darman",
+   "name_fa": "سهل گستران درمان (نوین پویا)",
+   "name_en": "Sahl Gostaran Darman (Novin Pouya)",
+   "aliases": [
+    "سهل گستران درمان (نوین پویا)",
+    "سهل گستران درمان",
+    "نوین پویا",
+    "Sahl Gostaran Darman (Novin Pouya)",
+    "Sahl Gostaran Darman",
+    "Novin Pouya"
+   ]
+  },
+  {
+   "slug": "pooyesh-paya",
+   "name_fa": "طراح تجهیز پویش پایا",
+   "name_en": "Tarrah Tajhiz Pooyesh Paya",
+   "aliases": [
+    "طراح تجهیز پویش پایا",
+    "Tarrah Tajhiz Pooyesh Paya"
+   ]
+  },
+  {
+   "slug": "meditechsys",
+   "name_fa": "مدی تک سیس (کنسرسیوم دیالیز ایران)",
+   "name_en": "Meditechsys (Iran Dialysis Consortium)",
+   "aliases": [
+    "مدی تک سیس (کنسرسیوم دیالیز ایران)",
+    "مدی تک سیس",
+    "کنسرسیوم دیالیز ایران",
+    "Meditechsys (Iran Dialysis Consortium)",
+    "Meditechsys",
+    "Iran Dialysis Consortium"
+   ]
+  },
+  {
+   "slug": "dio-pars",
+   "name_fa": "دایو پارس",
+   "name_en": "DIO Pars",
+   "aliases": [
+    "دایو پارس",
+    "DIO Pars"
+   ]
+  },
+  {
+   "slug": "imen-ijaz",
+   "name_fa": "ایمن ایجاز",
+   "name_en": "Imen Ijaz",
+   "aliases": [
+    "ایمن ایجاز",
+    "Imen Ijaz"
+   ]
+  },
+  {
+   "slug": "shima-parto",
+   "name_fa": "شیما پرتو",
+   "name_en": "Shima Parto",
+   "aliases": [
+    "شیما پرتو",
+    "Shima Parto"
+   ]
+  },
+  {
+   "slug": "pars-sorang",
+   "name_fa": "پارس سرنگ",
+   "name_en": "Pars Sorang (Pars Syringe)",
+   "aliases": [
+    "پارس سرنگ",
+    "Pars Sorang (Pars Syringe)",
+    "Pars Sorang",
+    "Pars Syringe"
+   ]
+  },
+  {
+   "slug": "maad-zist-fanavar",
+   "name_fa": "ماد زیست فن‌آور بین‌الملل",
+   "name_en": "Maad Zist Fanavar International",
+   "aliases": [
+    "ماد زیست فن‌آور بین‌الملل",
+    "Maad Zist Fanavar International"
+   ]
+  },
+  {
+   "slug": "pak-farayand-iranian",
+   "name_fa": "پاک فرآیند ایرانیان",
+   "name_en": "Pak Farayand Iranian",
+   "aliases": [
+    "پاک فرآیند ایرانیان",
+    "Pak Farayand Iranian"
+   ]
+  },
+  {
+   "slug": "pol-ideal-tajhiz",
+   "name_fa": "پل ایده‌آل تجهیز",
+   "name_en": "Pol Ideal Tajhiz (PIT)",
+   "aliases": [
+    "پل ایده‌آل تجهیز",
+    "Pol Ideal Tajhiz (PIT)",
+    "Pol Ideal Tajhiz"
+   ]
+  },
+  {
+   "slug": "pooyandegan-rah-saadat",
+   "name_fa": "پویندگان راه سعادت",
+   "name_en": "Pooyandegan Rah Saadat",
+   "aliases": [
+    "پویندگان راه سعادت",
+    "Pooyandegan Rah Saadat"
+   ]
+  },
+  {
+   "slug": "kahroba-tarasheh",
+   "name_fa": "فنی مهندسی کهربا تراشه",
+   "name_en": "Kahroba Tarasheh (KTC Medical)",
+   "aliases": [
+    "فنی مهندسی کهربا تراشه",
+    "Kahroba Tarasheh (KTC Medical)",
+    "Kahroba Tarasheh",
+    "KTC Medical"
+   ]
+  },
+  {
+   "slug": "daru-darman-persia",
+   "name_fa": "دارو درمان پرشیا",
+   "name_en": "Daru Darman Persia",
+   "aliases": [
+    "دارو درمان پرشیا",
+    "Daru Darman Persia"
+   ]
+  },
+  {
+   "slug": "daya-danesh-gostar",
+   "name_fa": "دایا دانش گستر آرمان (بیتامد)",
+   "name_en": "Daya Danesh Gostar Arman (Bitamed)",
+   "aliases": [
+    "دایا دانش گستر آرمان (بیتامد)",
+    "دایا دانش گستر آرمان",
+    "بیتامد",
+    "Daya Danesh Gostar Arman (Bitamed)",
+    "Daya Danesh Gostar Arman",
+    "Bitamed"
+   ]
+  },
+  {
+   "slug": "sakht-koushan-medescop",
+   "name_fa": "سخت‌کوشان آوای گل نرگس (مدسکوپ)",
+   "name_en": "Sakht Koushan Avaye Gol Narges (Medescop)",
+   "aliases": [
+    "سخت‌کوشان آوای گل نرگس (مدسکوپ)",
+    "سخت‌کوشان آوای گل نرگس",
+    "مدسکوپ",
+    "Sakht Koushan Avaye Gol Narges (Medescop)",
+    "Sakht Koushan Avaye Gol Narges",
+    "Medescop"
+   ]
+  },
+  {
+   "slug": "teba-zist-polymer",
+   "name_fa": "طبا زیست پلیمر (تریتا)",
+   "name_en": "Teba Zist Polymer (Treetta)",
+   "aliases": [
+    "طبا زیست پلیمر (تریتا)",
+    "طبا زیست پلیمر",
+    "تریتا",
+    "Teba Zist Polymer (Treetta)",
+    "Teba Zist Polymer",
+    "Treetta"
+   ]
+  },
+  {
+   "slug": "fanavar-teb-spadana",
+   "name_fa": "فناور طب اسپادانا",
+   "name_en": "Fanavar Teb Spadana",
+   "aliases": [
+    "فناور طب اسپادانا",
+    "Fanavar Teb Spadana"
+   ]
+  },
+  {
+   "slug": "mabna-tejarat-pasargad",
+   "name_fa": "تولیدی مبنا تجارت پاسارگاد",
+   "name_en": "Mabna Tejarat Pasargad",
+   "aliases": [
+    "تولیدی مبنا تجارت پاسارگاد",
+    "مبنا تجارت پاسارگاد",
+    "Mabna Tejarat Pasargad"
+   ]
+  },
+  {
+   "slug": "melorin",
+   "name_fa": "تولیدی و بازرگانی ملورین",
+   "name_en": "Melorin",
+   "aliases": [
+    "تولیدی و بازرگانی ملورین",
+    "و بازرگانی ملورین",
+    "Melorin"
+   ]
   }
  ]
 }
