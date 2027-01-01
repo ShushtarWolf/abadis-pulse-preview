@@ -2651,5 +2651,95 @@
   "city": "تهران",
   "source_location": "تهران",
   "geocoder": "Nominatim"
+ },
+ "bahar-teb-amin": {
+  "lat": 34.0954,
+  "lng": 49.7013,
+  "precision": "city",
+  "query": "اراک",
+  "city": "اراک",
+  "source_location": "اراک",
+  "geocoder": "Nominatim"
+ },
+ "atila-orthoped": {
+  "lat": 35.3219,
+  "lng": 46.9862,
+  "precision": "city",
+  "query": "سنندج",
+  "city": "سنندج",
+  "source_location": "سنندج",
+  "geocoder": "Nominatim"
+ },
+ "arka-tajhiz-parsian": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "abzar-jarahan-urmia": {
+  "lat": 37.5527,
+  "lng": 45.0761,
+  "precision": "city",
+  "query": "ارومیه",
+  "city": "ارومیه",
+  "source_location": "ارومیه",
+  "geocoder": "Nominatim"
+ },
+ "behdis-tajhiz-kasra": {
+  "lat": 35.5935,
+  "lng": 51.44,
+  "precision": "city",
+  "query": "ری",
+  "city": "ری",
+  "source_location": "ری",
+  "geocoder": "Nominatim"
+ },
+ "paten-salamat-asia": {
+  "lat": 36.6769,
+  "lng": 48.4963,
+  "precision": "city",
+  "query": "زنجان",
+  "city": "زنجان",
+  "source_location": "زنجان",
+  "geocoder": "Nominatim"
+ },
+ "raouf-shafa": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "tajhizat-pishrafteh-darman-toos": {
+  "lat": 36.2604623,
+  "lng": 59.6167549,
+  "precision": "city",
+  "query": "مشهد",
+  "city": "مشهد",
+  "source_location": "مشهد",
+  "geocoder": "Nominatim"
+ },
+ "pejvak-ava-sahar": {
+  "lat": 35.6892523,
+  "lng": 51.3896004,
+  "precision": "city",
+  "query": "تهران",
+  "city": "تهران",
+  "source_location": "تهران",
+  "geocoder": "Nominatim"
+ },
+ "toseeh-darman-fartak": {
+  "lat": 34.6399,
+  "lng": 50.8759,
+  "precision": "city",
+  "query": "قم",
+  "city": "قم",
+  "source_location": "قم",
+  "geocoder": "Nominatim"
  }
 }

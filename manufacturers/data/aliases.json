@@ -3426,6 +3426,328 @@
     "نواتیس طب",
     "Novatis Teb"
    ]
+  },
+  {
+   "slug": "bahar-teb-amin",
+   "name_fa": "بهار طب امین",
+   "name_en": "Bahar Teb Amin",
+   "aliases": [
+    "بهار طب امین",
+    "Bahar Teb Amin"
+   ]
+  },
+  {
+   "slug": "salamat-gostar-nanodaru",
+   "name_fa": "سلامت گستر نانو دارو",
+   "name_en": "Salamat Gostar Nanodaru",
+   "aliases": [
+    "سلامت گستر نانو دارو",
+    "Salamat Gostar Nanodaru"
+   ]
+  },
+  {
+   "slug": "aban-teb-apadana",
+   "name_fa": "آبان طب آپادانا",
+   "name_en": "Aban Teb Apadana",
+   "aliases": [
+    "آبان طب آپادانا",
+    "Aban Teb Apadana"
+   ]
+  },
+  {
+   "slug": "ati-salamat-afrand-mana",
+   "name_fa": "آتی سلامت افرند مانا",
+   "name_en": "Ati Salamat Afrand Mana (ASAM)",
+   "aliases": [
+    "آتی سلامت افرند مانا",
+    "Ati Salamat Afrand Mana"
+   ]
+  },
+  {
+   "slug": "atila-orthoped",
+   "name_fa": "آتیلا ارتوپد",
+   "name_en": "Atila Orthoped",
+   "aliases": [
+    "آتیلا ارتوپد",
+    "Atila Orthoped"
+   ]
+  },
+  {
+   "slug": "arta-tajhiz-arnika",
+   "name_fa": "آرتا تجهیز آرنیکا",
+   "name_en": "Arta Tajhiz Arnika",
+   "aliases": [
+    "آرتا تجهیز آرنیکا",
+    "Arta Tajhiz Arnika"
+   ]
+  },
+  {
+   "slug": "arka-tajhiz-parsian",
+   "name_fa": "آرکا تجهیز پارسیان",
+   "name_en": "Arka Tajhiz Parsian",
+   "aliases": [
+    "آرکا تجهیز پارسیان",
+    "Arka Tajhiz Parsian"
+   ]
+  },
+  {
+   "slug": "arman-bakhshan-sanat",
+   "name_fa": "آرمان بخشان صنعت",
+   "name_en": "Arman Bakhshan Sanat",
+   "aliases": [
+    "آرمان بخشان صنعت",
+    "Arman Bakhshan Sanat"
+   ]
+  },
+  {
+   "slug": "arman-javid-salman",
+   "name_fa": "آرمان جاوید سلمان",
+   "name_en": "Arman Javid Salman",
+   "aliases": [
+    "آرمان جاوید سلمان",
+    "Arman Javid Salman"
+   ]
+  },
+  {
+   "slug": "ava-yekta-samaneh-novin",
+   "name_fa": "آوا یکتا سامانه نوین",
+   "name_en": "Ava Yekta Samaneh Novin (Avita)",
+   "aliases": [
+    "آوا یکتا سامانه نوین",
+    "Ava Yekta Samaneh Novin"
+   ]
+  },
+  {
+   "slug": "abzar-jarahan-urmia",
+   "name_fa": "ابزار جراحان ارومیه",
+   "name_en": "Abzar Jarahan Urmia",
+   "aliases": [
+    "ابزار جراحان ارومیه",
+    "Abzar Jarahan Urmia"
+   ]
+  },
+  {
+   "slug": "ehya-gostar-teb-farayand",
+   "name_fa": "احیا گستر طب فرآیند",
+   "name_en": "Ehya Gostar Teb Farayand",
+   "aliases": [
+    "احیا گستر طب فرآیند",
+    "Ehya Gostar Teb Farayand",
+    "احیا گستر طب فرایند"
+   ]
+  },
+  {
+   "slug": "arsha-teb-mobin",
+   "name_fa": "ارشا طب مبین",
+   "name_en": "Arsha Teb Mobin",
+   "aliases": [
+    "ارشا طب مبین",
+    "Arsha Teb Mobin"
+   ]
+  },
+  {
+   "slug": "andishkaran-sanat-yasamin",
+   "name_fa": "اندیش کاران صنعت یاسمین",
+   "name_en": "Andishkaran Sanat Yasamin (Aksan)",
+   "aliases": [
+    "اندیش کاران صنعت یاسمین",
+    "Andishkaran Sanat Yasamin"
+   ]
+  },
+  {
+   "slug": "irsa-behsazan-caspian",
+   "name_fa": "ایرسا بهسازان کاسپین",
+   "name_en": "Irsa Behsazan Caspian",
+   "aliases": [
+    "ایرسا بهسازان کاسپین",
+    "Irsa Behsazan Caspian"
+   ]
+  },
+  {
+   "slug": "baniyan-teb-sarv",
+   "name_fa": "بانیان طب سرو",
+   "name_en": "Baniyan Teb Sarv (Ortino)",
+   "aliases": [
+    "بانیان طب سرو",
+    "Baniyan Teb Sarv"
+   ]
+  },
+  {
+   "slug": "bardia-teb-salamat",
+   "name_fa": "بردیا طب سلامت",
+   "name_en": "Bardia Teb Salamat (MEPA)",
+   "aliases": [
+    "بردیا طب سلامت",
+    "Bardia Teb Salamat"
+   ]
+  },
+  {
+   "slug": "bahar-zist-azma-pajouh",
+   "name_fa": "بهار زیست آزما پژوه",
+   "name_en": "Bahar Zist Azma Pajouh",
+   "aliases": [
+    "بهار زیست آزما پژوه",
+    "Bahar Zist Azma Pajouh"
+   ]
+  },
+  {
+   "slug": "behdis-tajhiz-kasra",
+   "name_fa": "بهدیس تجهیز کسری",
+   "name_en": "Behdis Tajhiz Kasra",
+   "aliases": [
+    "بهدیس تجهیز کسری",
+    "Behdis Tajhiz Kasra"
+   ]
+  },
+  {
+   "slug": "paten-salamat-asia",
+   "name_fa": "پاتن سلامت آسیا",
+   "name_en": "Paten Salamat Asia",
+   "aliases": [
+    "پاتن سلامت آسیا",
+    "Paten Salamat Asia"
+   ]
+  },
+  {
+   "slug": "padyab-teb",
+   "name_fa": "پادیاب طب",
+   "name_en": "Padyab Teb",
+   "aliases": [
+    "پادیاب طب",
+    "Padyab Teb"
+   ]
+  },
+  {
+   "slug": "pars-parto-amertat",
+   "name_fa": "پارس پرتو امرتات",
+   "name_en": "Pars Parto Amertat",
+   "aliases": [
+    "پارس پرتو امرتات",
+    "Pars Parto Amertat"
+   ]
+  },
+  {
+   "slug": "parto-pezeshki-iranian-jahan",
+   "name_fa": "پرتو پزشکی ایرانیان جهان",
+   "name_en": "Parto Pezeshki Iranian Jahan",
+   "aliases": [
+    "پرتو پزشکی ایرانیان جهان",
+    "Parto Pezeshki Iranian Jahan"
+   ]
+  },
+  {
+   "slug": "pedasys-pasargad",
+   "name_fa": "پویندگان دانش سیستم های توان افزای پاسارگاد",
+   "name_en": "Pedasys Pasargad",
+   "aliases": [
+    "پویندگان دانش سیستم های توان افزای پاسارگاد",
+    "Pedasys Pasargad"
+   ]
+  },
+  {
+   "slug": "pishgaman-daru-tajhiz",
+   "name_fa": "پیشگامان دارو تجهیز",
+   "name_en": "Pishgaman Daru Tajhiz",
+   "aliases": [
+    "پیشگامان دارو تجهیز",
+    "Pishgaman Daru Tajhiz"
+   ]
+  },
+  {
+   "slug": "pishgaman-teb-anahita",
+   "name_fa": "پیشگامان طب آناهیتا",
+   "name_en": "Pishgaman Teb Anahita",
+   "aliases": [
+    "پیشگامان طب آناهیتا",
+    "Pishgaman Teb Anahita"
+   ]
+  },
+  {
+   "slug": "pinar-teb-pishgam-tajhiz",
+   "name_fa": "پینار طب پیشگام تجهیز",
+   "name_en": "Pinar Teb Pishgam Tajhiz (PointMed)",
+   "aliases": [
+    "پینار طب پیشگام تجهیز",
+    "Pinar Teb Pishgam Tajhiz"
+   ]
+  },
+  {
+   "slug": "tebyan-afzar-hakim",
+   "name_fa": "تبیان افزار حکیم",
+   "name_en": "Tebyan Afzar Hakim (Tebyan Medical)",
+   "aliases": [
+    "تبیان افزار حکیم",
+    "Tebyan Afzar Hakim (Tebyan Medical)",
+    "Tebyan Afzar Hakim",
+    "Tebyan Medical"
+   ]
+  },
+  {
+   "slug": "raouf-shafa",
+   "name_fa": "تجهیزات پزشکی رئوف شفا",
+   "name_en": "Raouf Shafa Medical",
+   "aliases": [
+    "تجهیزات پزشکی رئوف شفا",
+    "رئوف شفا",
+    "Raouf Shafa Medical"
+   ]
+  },
+  {
+   "slug": "alikhani-radiology",
+   "name_fa": "تجهیزات پزشکی و‌ رادیولوژی علیخانی",
+   "name_en": "Alikhani Medical & Radiology",
+   "aliases": [
+    "تجهیزات پزشکی و‌ رادیولوژی علیخانی",
+    "و‌ رادیولوژی علیخانی",
+    "Alikhani Medical & Radiology"
+   ]
+  },
+  {
+   "slug": "tajhizat-pishrafteh-darman-toos",
+   "name_fa": "تجهیزات پیشرفته درمان توس",
+   "name_en": "Tajhizat Pishrafteh Darman Toos",
+   "aliases": [
+    "تجهیزات پیشرفته درمان توس",
+    "Tajhizat Pishrafteh Darman Toos"
+   ]
+  },
+  {
+   "slug": "pejvak-ava-sahar",
+   "name_fa": "تحقیقاتی فناوری پژواک آوا سحر",
+   "name_en": "Pejvak Ava Sahar",
+   "aliases": [
+    "تحقیقاتی فناوری پژواک آوا سحر",
+    "Pejvak Ava Sahar"
+   ]
+  },
+  {
+   "slug": "tavan-tan-khazar",
+   "name_fa": "توان تن خزر",
+   "name_en": "Tavan Tan Khazar",
+   "aliases": [
+    "توان تن خزر",
+    "Tavan Tan Khazar"
+   ]
+  },
+  {
+   "slug": "toseeh-darman-fartak",
+   "name_fa": "توسعه درمان فرتاک",
+   "name_en": "Toseeh Darman Fartak",
+   "aliases": [
+    "توسعه درمان فرتاک",
+    "Toseeh Darman Fartak"
+   ]
+  },
+  {
+   "slug": "toseeh-madar-hero",
+   "name_fa": "توسعه مدار هیرو",
+   "name_en": "Toseeh Madar Hero (Roxana Medical)",
+   "aliases": [
+    "توسعه مدار هیرو",
+    "Toseeh Madar Hero (Roxana Medical)",
+    "Toseeh Madar Hero",
+    "Roxana Medical"
+   ]
   }
  ]
 }
