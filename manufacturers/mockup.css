@@ -1,4 +1,4 @@
-/* Mockups v2 — «بانک تولیدکنندگان تجهیزات پزشکی ایران». Uses the preview site's own tokens and self-hosted Vazirmatn. */
+/* Mockups v2 — «بانک شرکت‌های تجهیزات پزشکی ایران». Uses the preview site's own tokens and self-hosted Vazirmatn. */
 :root{--shadow:0 1px 2px rgba(36,41,47,.04),0 6px 20px rgba(36,41,47,.05);--shadow-h:0 2px 4px rgba(36,41,47,.05),0 12px 28px rgba(36,41,47,.09);--r:16px}
 .ic{width:18px;height:18px;flex:none;display:inline-block;vertical-align:-3px}
 .mock-label{display:inline-block;font-size:12px;font-weight:700;color:#5b4500;background:#FFF4D6;border:1px solid #EBD79A;border-radius:999px;padding:0 10px;line-height:1.9}
@@ -393,3 +393,28 @@ a.company-link:hover{color:var(--pom-dark);text-decoration-color:var(--pom-dark)
 .cards>.card{min-width:0}
 .card .ch>div{min-width:0;overflow:hidden}
 .card .en{max-width:100%}
+
+/* ---------- company types ---------- */
+.type-tabs{display:flex;gap:8px;margin:0 0 10px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+.type-tabs::-webkit-scrollbar{display:none}
+.type-tab{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:6px 16px;min-height:44px;cursor:pointer;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s,color .15s}
+.type-tab .ic{width:17px;height:17px;flex:none}
+.type-tab small{font-size:12px;font-weight:600;background:var(--paper,#f5f2ef);color:var(--muted);border-radius:999px;padding:0 8px;line-height:1.8}
+.type-tab:hover{border-color:#D9B3BA}
+.type-tab[aria-pressed=true]{background:var(--pom);border-color:var(--pom);color:#fff;font-weight:700}
+.type-tab[aria-pressed=true] small{background:rgba(255,255,255,.18);color:#fff}
+.type-tab:focus-visible{outline:3px solid var(--abadis);outline-offset:-3px}
+.pill.type-badge{color:var(--abadis);background:var(--abadis-soft);border:1px solid #BFDDD7;font-weight:600;font-size:12px}
+.pill.type-badge .ic{width:13px;height:13px;flex:none}
+.pill.type-importer{color:#285780;background:#edf4fa;border-color:#cbddea}
+.pill.type-exporter{color:#795323;background:#faf3e8;border-color:#ead8bd}
+.pill.type-distributor{color:#624b80;background:#f3eefa;border-color:#ded2ed}
+.type-note{position:relative}
+.crumbs{overflow-wrap:anywhere}
+@media(max-width:600px){
+ .type-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:4px;margin-bottom:8px;border-radius:12px;overflow:visible}
+ .type-tab{grid-column:span 2;padding:2px 5px;min-height:38px;font-size:12.5px;gap:4px;min-width:0;border-radius:8px}
+ .type-tab:nth-child(n+4){grid-column:span 3}
+ .type-tab .ic{display:none}
+ .type-tab small{padding:0 5px;font-size:11px;line-height:1.7}
+}

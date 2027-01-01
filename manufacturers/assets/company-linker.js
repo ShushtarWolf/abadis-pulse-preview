@@ -108,7 +108,7 @@
           link.href = base + "company/" + hit.slug + ".html";
           link.className = "company-link";
           link.setAttribute("data-company", hit.slug);
-          link.title = "پروفایل " + hit.name + " در بانک تولیدکنندگان";
+          link.title = "پروفایل " + hit.name + " در بانک شرکت‌های تجهیزات پزشکی ایران";
           link.textContent = text.slice(i, hit.end);
           frag.appendChild(link);
           linked[hit.slug] = (linked[hit.slug] || 0) + 1;

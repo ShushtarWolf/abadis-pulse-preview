@@ -46,8 +46,8 @@
     selected.forEach(function (id) { set[id] = true; });
     var shown = data.companies.filter(function (c) { return set[c.id]; }).length;
     var missing = selected.length - shown;
-    var t = fa(shown) + " تولیدکننده روی نقشه";
-    if (missing > 0) t += " · " + fa(missing) + " تولیدکننده بدون موقعیت ثبت‌شده";
+    var t = fa(shown) + " شرکت روی نقشه";
+    if (missing > 0) t += " · " + fa(missing) + " شرکت بدون موقعیت ثبت‌شده";
     status.textContent = t;
   }
   summary();
@@ -223,7 +223,7 @@
         var city = m.company.city || m.company.location;
         if (cities.indexOf(city) < 0) cities.push(city);
       });
-      list.appendChild(el("strong", "map-pop-name", fa(children.length) + " تولیدکننده" + (cities.length === 1 && cities[0] ? " در " + cities[0] : "")));
+      list.appendChild(el("strong", "map-pop-name", fa(children.length) + " شرکت" + (cities.length === 1 && cities[0] ? " در " + cities[0] : "")));
       var ul = el("div", "map-list-items");
       children.forEach(function (m) { ul.appendChild(popup(m.company)); });
       list.appendChild(ul);
@@ -286,7 +286,7 @@
     clusters && clusters.on("animationend clustermouseover", function () { labelClusters(); });
     function labelClusters() {
       canvas.querySelectorAll(".mk-cluster").forEach(function (n) {
-        n.setAttribute("aria-label", "گروه " + n.textContent + " تولیدکننده");
+        n.setAttribute("aria-label", "گروه " + n.textContent + " شرکت");
       });
     }
     map.on("popupopen", function (e) {
