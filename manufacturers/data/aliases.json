@@ -1711,6 +1711,428 @@
     "نوین باند اصفهان",
     "Novin Band Isfahan"
    ]
+  },
+  {
+   "slug": "havayar",
+   "name_fa": "هوایار",
+   "name_en": "Havayar Industrial Group",
+   "aliases": [
+    "هوایار",
+    "Havayar Industrial Group"
+   ]
+  },
+  {
+   "slug": "vira-fan-gostar-adak",
+   "name_fa": "ویرا فن گستر برتر آداک",
+   "name_en": "Vira Fan Gostar Bartar Adak (Virafba)",
+   "aliases": [
+    "ویرا فن گستر برتر آداک",
+    "Vira Fan Gostar Bartar Adak (Virafba)",
+    "Vira Fan Gostar Bartar Adak",
+    "Virafba"
+   ]
+  },
+  {
+   "slug": "padtan-elm",
+   "name_fa": "پادتن علم",
+   "name_en": "Padtan Elm",
+   "aliases": [
+    "پادتن علم",
+    "Padtan Elm"
+   ]
+  },
+  {
+   "slug": "paya-sotorg-tehran",
+   "name_fa": "پایا سترگ تهران",
+   "name_en": "Paya Sotorg Tehran",
+   "aliases": [
+    "پایا سترگ تهران",
+    "Paya Sotorg Tehran"
+   ]
+  },
+  {
+   "slug": "pooyesh-darman-caspian",
+   "name_fa": "پویش درمان گستر کاسپین",
+   "name_en": "Pooyesh Darman Gostar Caspian",
+   "aliases": [
+    "پویش درمان گستر کاسپین",
+    "Pooyesh Darman Gostar Caspian"
+   ]
+  },
+  {
+   "slug": "pezhvak-teb-pooya",
+   "name_fa": "پژواک طب پویا",
+   "name_en": "Pezhvak Teb Pooya",
+   "aliases": [
+    "پژواک طب پویا",
+    "Pezhvak Teb Pooya"
+   ]
+  },
+  {
+   "slug": "chalian-teb",
+   "name_fa": "چالیان طب",
+   "name_en": "Chalian Teb Medical Equipment",
+   "aliases": [
+    "چالیان طب",
+    "Chalian Teb Medical Equipment"
+   ]
+  },
+  {
+   "slug": "aria-salamat-ayrik",
+   "name_fa": "آریا سلامت آیریک",
+   "name_en": "Aria Salamat Ayrik",
+   "aliases": [
+    "آریا سلامت آیریک",
+    "Aria Salamat Ayrik"
+   ]
+  },
+  {
+   "slug": "alton-tamin-pooya",
+   "name_fa": "آلتون تأمین پویا",
+   "name_en": "Alton Tamin Pooya",
+   "aliases": [
+    "آلتون تأمین پویا",
+    "Alton Tamin Pooya"
+   ]
+  },
+  {
+   "slug": "abzar-darman-salem",
+   "name_fa": "ابزار درمان",
+   "name_en": "Abzar Darman Salem",
+   "aliases": [
+    "ابزار درمان",
+    "Abzar Darman Salem"
+   ]
+  },
+  {
+   "slug": "iran-pharmis",
+   "name_fa": "ایران فارمیس",
+   "name_en": "Iran Pharmis",
+   "aliases": [
+    "ایران فارمیس",
+    "Iran Pharmis"
+   ]
+  },
+  {
+   "slug": "imen-teb-pooya-hakim",
+   "name_fa": "ایمن طب پویا حکیم",
+   "name_en": "Imen Teb Pooya Hakim",
+   "aliases": [
+    "ایمن طب پویا حکیم",
+    "Imen Teb Pooya Hakim"
+   ]
+  },
+  {
+   "slug": "safa-teb",
+   "name_fa": "باند و گاز صفا طب",
+   "name_en": "Safa Teb Bandage & Gauze",
+   "aliases": [
+    "باند و گاز صفا طب",
+    "Safa Teb Bandage & Gauze"
+   ]
+  },
+  {
+   "slug": "bushehr-plast-kar",
+   "name_fa": "بوشهر پلاست کار",
+   "name_en": "Bushehr Plast Kar",
+   "aliases": [
+    "بوشهر پلاست کار",
+    "Bushehr Plast Kar"
+   ]
+  },
+  {
+   "slug": "tamin-shafa-pars",
+   "name_fa": "تامین شفا پارس",
+   "name_en": "Tamin Shafa Pars",
+   "aliases": [
+    "تامین شفا پارس",
+    "Tamin Shafa Pars"
+   ]
+  },
+  {
+   "slug": "tadarokat-darman-eltiam",
+   "name_fa": "تدارکات درمان التیام",
+   "name_en": "Tadarokat Darman Eltiam",
+   "aliases": [
+    "تدارکات درمان التیام",
+    "Tadarokat Darman Eltiam"
+   ]
+  },
+  {
+   "slug": "tadbir-teb-parsian",
+   "name_fa": "تدبیر طب پارسیان",
+   "name_en": "Tadbir Teb Parsian",
+   "aliases": [
+    "تدبیر طب پارسیان",
+    "Tadbir Teb Parsian"
+   ]
+  },
+  {
+   "slug": "tida-pharmed",
+   "name_fa": "تیدا فارمد",
+   "name_en": "Tida Pharmed",
+   "aliases": [
+    "تیدا فارمد",
+    "Tida Pharmed"
+   ]
+  },
+  {
+   "slug": "dayan-tajhiz-tat",
+   "name_fa": "دایان تجهیز تات",
+   "name_en": "Dayan Tajhiz Tat",
+   "aliases": [
+    "دایان تجهیز تات",
+    "Dayan Tajhiz Tat"
+   ]
+  },
+  {
+   "slug": "radis-teb",
+   "name_fa": "رادیس طب",
+   "name_en": "Radis Teb Medical",
+   "aliases": [
+    "رادیس طب",
+    "Radis Teb Medical"
+   ]
+  },
+  {
+   "slug": "zandi-teb-sesib",
+   "name_fa": "زندی طب سه سیب",
+   "name_en": "Zandi Teb Se Sib",
+   "aliases": [
+    "زندی طب سه سیب",
+    "Zandi Teb Se Sib"
+   ]
+  },
+  {
+   "slug": "sina-max-arad",
+   "name_fa": "سینا مکث آراد",
+   "name_en": "Sina Max Arad",
+   "aliases": [
+    "سینا مکث آراد",
+    "Sina Max Arad"
+   ]
+  },
+  {
+   "slug": "sane-teb",
+   "name_fa": "صانع طب",
+   "name_en": "Sane Teb",
+   "aliases": [
+    "صانع طب",
+    "Sane Teb"
+   ]
+  },
+  {
+   "slug": "novin-pooshesh-nilsam",
+   "name_fa": "نوین پوشش نیل سام",
+   "name_en": "Novin Pooshesh Nil Sam",
+   "aliases": [
+    "نوین پوشش نیل سام",
+    "Novin Pooshesh Nil Sam"
+   ]
+  },
+  {
+   "slug": "pooyandegan-sadra-espoota",
+   "name_fa": "پویندگان راه سلامت صدرا اسپوتا",
+   "name_en": "Pooyandegan Rah Salamat Sadra Espoota",
+   "aliases": [
+    "پویندگان راه سلامت صدرا اسپوتا",
+    "Pooyandegan Rah Salamat Sadra Espoota"
+   ]
+  },
+  {
+   "slug": "payam-teb-keyhan",
+   "name_fa": "پیام طب کیهان",
+   "name_en": "Payam Teb Keyhan",
+   "aliases": [
+    "پیام طب کیهان",
+    "Payam Teb Keyhan"
+   ]
+  },
+  {
+   "slug": "karin-med-khavarmianeh",
+   "name_fa": "کرین مد خاورمیانه",
+   "name_en": "Karin Med Middle East",
+   "aliases": [
+    "کرین مد خاورمیانه",
+    "Karin Med Middle East"
+   ]
+  },
+  {
+   "slug": "darya-teb-andishan",
+   "name_fa": "دریای طب اندیشان",
+   "name_en": "Darya Teb Andishan (DTA)",
+   "aliases": [
+    "دریای طب اندیشان",
+    "Darya Teb Andishan (DTA)",
+    "Darya Teb Andishan"
+   ]
+  },
+  {
+   "slug": "ava-tajhiz-iranian",
+   "name_fa": "آوا تجهیز ایرانیان",
+   "name_en": "Ava Tajhiz Iranian (Ati Care)",
+   "aliases": [
+    "آوا تجهیز ایرانیان",
+    "Ava Tajhiz Iranian (Ati Care)",
+    "Ava Tajhiz Iranian",
+    "Ati Care"
+   ]
+  },
+  {
+   "slug": "behfar-teb",
+   "name_fa": "ایرانیان تجهیز بهفر طب",
+   "name_en": "Iranian Tajhiz Behfar Teb",
+   "aliases": [
+    "ایرانیان تجهیز بهفر طب",
+    "Iranian Tajhiz Behfar Teb"
+   ]
+  },
+  {
+   "slug": "behta-medical",
+   "name_fa": "بهتا تفکر ناب سلامت",
+   "name_en": "Behta Tafakor Nab Salamat",
+   "aliases": [
+    "بهتا تفکر ناب سلامت",
+    "Behta Tafakor Nab Salamat"
+   ]
+  },
+  {
+   "slug": "tebkaran-iranian",
+   "name_fa": "تعاونی تولید صنایع پزشکی طب کاران ایرانیان",
+   "name_en": "Tebkaran Iranian Medical Industries",
+   "aliases": [
+    "تعاونی تولید صنایع پزشکی طب کاران ایرانیان",
+    "Tebkaran Iranian Medical Industries"
+   ]
+  },
+  {
+   "slug": "iran-tolid-palesh",
+   "name_fa": "صنایع پزشکی ایران تولید پالش گستر",
+   "name_en": "Iran Tolid Palesh Gostar",
+   "aliases": [
+    "صنایع پزشکی ایران تولید پالش گستر",
+    "ایران تولید پالش گستر",
+    "پزشکی ایران تولید پالش گستر",
+    "Iran Tolid Palesh Gostar"
+   ]
+  },
+  {
+   "slug": "faraz-gostar-farham",
+   "name_fa": "فراز گستر فرهام",
+   "name_en": "Faraz Gostar Farham (Ador)",
+   "aliases": [
+    "فراز گستر فرهام",
+    "Faraz Gostar Farham (Ador)",
+    "Faraz Gostar Farham",
+    "Ador"
+   ]
+  },
+  {
+   "slug": "fan-azarakhsh",
+   "name_fa": "فن آذرخش",
+   "name_en": "Fan Azarakhsh",
+   "aliases": [
+    "فن آذرخش",
+    "Fan Azarakhsh"
+   ]
+  },
+  {
+   "slug": "navid-asayesh-parsian",
+   "name_fa": "نوید آسایش پارسیان",
+   "name_en": "Navid Asayesh Parsian",
+   "aliases": [
+    "نوید آسایش پارسیان",
+    "Navid Asayesh Parsian"
+   ]
+  },
+  {
+   "slug": "vala-darman-amirkabir",
+   "name_fa": "والا درمان امیر کبیر",
+   "name_en": "Vala Darman Amir Kabir (VDA)",
+   "aliases": [
+    "والا درمان امیر کبیر",
+    "Vala Darman Amir Kabir (VDA)",
+    "Vala Darman Amir Kabir"
+   ]
+  },
+  {
+   "slug": "kavoosh-teb-zaman",
+   "name_fa": "کاوش طب زمان",
+   "name_en": "Kavoosh Teb Zaman (Kavoosh Mega)",
+   "aliases": [
+    "کاوش طب زمان",
+    "Kavoosh Teb Zaman (Kavoosh Mega)",
+    "Kavoosh Teb Zaman",
+    "Kavoosh Mega"
+   ]
+  },
+  {
+   "slug": "abnus-teb-hormoz",
+   "name_fa": "آبنوس طب هرمز",
+   "name_en": "Abnus Teb Hormoz",
+   "aliases": [
+    "آبنوس طب هرمز",
+    "Abnus Teb Hormoz"
+   ]
+  },
+  {
+   "slug": "ata-teb-san-pouria",
+   "name_fa": "آتا طب سان پوریا",
+   "name_en": "Ata Teb San Pouria",
+   "aliases": [
+    "آتا طب سان پوریا",
+    "Ata Teb San Pouria"
+   ]
+  },
+  {
+   "slug": "azin-teb-salamat-razi",
+   "name_fa": "آذین طب سلامت رازی",
+   "name_en": "Azin Teb Salamat Razi (Medazinco)",
+   "aliases": [
+    "آذین طب سلامت رازی",
+    "Azin Teb Salamat Razi (Medazinco)",
+    "Azin Teb Salamat Razi",
+    "Medazinco"
+   ]
+  },
+  {
+   "slug": "armani-royal-kish",
+   "name_fa": "آرمانی رویال تکنولوژی کیش",
+   "name_en": "Armani Royal Technology Kish",
+   "aliases": [
+    "آرمانی رویال تکنولوژی کیش",
+    "Armani Royal Technology Kish"
+   ]
+  },
+  {
+   "slug": "iranian-hamgam-mehr",
+   "name_fa": "ایرانیان همگام مهر",
+   "name_en": "Iranian Hamgam Mehr (MEHA)",
+   "aliases": [
+    "ایرانیان همگام مهر",
+    "Iranian Hamgam Mehr (MEHA)",
+    "Iranian Hamgam Mehr",
+    "MEHA"
+   ]
+  },
+  {
+   "slug": "tan-asa-teb-novin",
+   "name_fa": "تن آسا طب نوین",
+   "name_en": "Tan Asa Teb Novin",
+   "aliases": [
+    "تن آسا طب نوین",
+    "Tan Asa Teb Novin"
+   ]
+  },
+  {
+   "slug": "danesh-teb-emrooz",
+   "name_fa": "دانش طب امروز",
+   "name_en": "Danesh Teb Emrooz (DTA)",
+   "aliases": [
+    "دانش طب امروز",
+    "Danesh Teb Emrooz (DTA)",
+    "Danesh Teb Emrooz"
+   ]
   }
  ]
 }
