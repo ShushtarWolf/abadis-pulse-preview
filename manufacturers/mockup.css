@@ -418,3 +418,35 @@ a.company-link:hover{color:var(--pom-dark);text-decoration-color:var(--pom-dark)
  .type-tab .ic{display:none}
  .type-tab small{padding:0 5px;font-size:11px;line-height:1.7}
 }
+
+/* ---------- 8,574 IMED directory additions ---------- */
+.dist-subwrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px;padding:10px 12px;background:#f7f8fa;border:1px solid var(--line);border-radius:12px}
+.dist-subwrap .sub-title{font-size:12.5px;color:var(--muted);font-weight:600;margin-left:4px}
+.dist-subtab{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:13px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.dist-subtab small{font-size:11.5px;opacity:.75;font-weight:600}
+.dist-subtab[aria-pressed="true"]{background:#0F625E;border-color:#0F625E;color:#fff}
+.dist-subtab[aria-pressed="true"] small{opacity:.95}
+.pill.type-dist-wholesale{background:#E8F4F3;color:#0F625E;border-color:#BFE0DC}
+.pill.type-dist-retail{background:#F5F1EB;color:#6E4B20;border-color:#E5D5BE}
+.pill.kb-badge{background:#EEF3FF;color:#1D4ED8;border-color:#C7D8FE}
+.pill.country-pill{background:#F3F5F8;color:#27364A;border-color:#DCE2EA}
+.pill.muted-pill{background:#F4F4F5;color:#52525B;border-color:#E4E4E7}
+.kb-toggle{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;white-space:nowrap;user-select:none}
+.kb-toggle input{accent-color:#A6152D;width:15px;height:15px;margin:0}
+.kv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px 18px;margin:0}
+.kv-row{padding:8px 0;border-bottom:1px dashed var(--line)}
+.kv-row dt{font-size:12px;color:var(--muted);margin-bottom:3px}
+.kv-row dd{margin:0;font-size:14px;font-weight:500;color:var(--ink);overflow-wrap:anywhere}
+.imed-src-note{display:flex;align-items:center;gap:6px;margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.imed-src-note .ic{width:16px;height:16px;color:#0F625E;flex:none}
+.sub-label{margin:12px 0 6px;font-size:13px;font-weight:600;color:var(--ink)}
+.sub-meta{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.pnote{margin:12px 0 0;font-size:14px;line-height:1.8;color:var(--ink)}
+.side-note{margin:0 0 12px;font-size:13.5px;line-height:1.7;color:var(--muted)}
+.load-more-wrap{display:flex;flex-direction:column;align-items:center;gap:8px;margin:22px 0 10px}
+.load-more-info{font-size:13px;color:var(--muted)}
+.mk-cluster{background:rgba(166,21,45,.18);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.mk-cluster div{width:32px;height:32px;border-radius:50%;background:#A6152D;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.22)}
+.mk-cluster-lg div{width:38px;height:38px;background:#7F0E22;font-size:12px}
+.mk-cluster-md div{width:34px;height:34px;background:#A6152D}
+.mk-cluster-sm div{width:28px;height:28px;background:#C8324B;font-size:11.5px}
